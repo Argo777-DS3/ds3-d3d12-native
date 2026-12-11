@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "I-0147",
+  "title": "The change-driven collect and rays' walk (workstream 7 step 2)",
+  "capability": "C3",
+  "state": "complete",
+  "owner": "R (Opus 5.5 high)",
+  "created_at": "2026-11-27T07:25:04Z",
+  "updated_at": "2026-11-28T15:10:00Z",
+  "budget": {
+    "iterations_max": 6,
+    "iterations_used": 6
+  },
+  "stop_reason": "success: tranches 1 to 3, Next steps 1, 2, 4 and tranche 4a kept; H3 refuted as implemented (no net gain: its serial per-walk work at least its static wall gain; code on claude/r-i147-h3s); tranche 4b to workstream 15"
+}

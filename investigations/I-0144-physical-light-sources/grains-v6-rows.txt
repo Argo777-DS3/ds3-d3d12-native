@@ -1,0 +1,3 @@
+# D-0339 F6, the grains v6 (Thomas 2026-12-06 06:34-06:38: more motion, smoother, the wooden interiors like the Archives alone): the Grand Archives' library (the stair point, inside, teleported) and the Cleansing Chapel (outside the places: no grain expected). Run-I139Tour -RowsFile, -LookSweep 2,-300,2 -Film 15.
+archives-stair=743,379@-194.0,72.5,191.8
+chapel=503,313

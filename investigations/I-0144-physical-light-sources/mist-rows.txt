@@ -1,0 +1,4 @@
+# D-0339 F3, the mist (rt-fog-mist, rt-fog-mist-2): Snowfield (the matter's place, Thomas), the Road and the High Wall (the far veil's rows); Eta's save, step4-eclipse-rows.txt's presses. Run-I139Tour -RowsFile.
+snowfield=923,280
+road=443,280
+highwall=323,280

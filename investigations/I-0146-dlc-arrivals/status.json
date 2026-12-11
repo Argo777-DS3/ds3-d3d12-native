@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "I-0146",
+  "title": "The DLC arrivals held black (ROADMAP 7 step 1)",
+  "capability": "C3",
+  "state": "complete",
+  "owner": "R",
+  "created_at": "2026-11-27T04:08:32Z",
+  "updated_at": "2026-11-27T06:25:00Z",
+  "budget": {
+    "iterations_max": 3,
+    "iterations_used": 3
+  },
+  "stop_reason": "success: the timeout follows DS3 world update gate; every rerun arrival ready"
+}

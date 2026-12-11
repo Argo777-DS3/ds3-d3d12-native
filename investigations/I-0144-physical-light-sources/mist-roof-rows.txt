@@ -1,0 +1,3 @@
+# D-0339 F3 v3, the banks none under a roof (7798cdd79): the great halls where i144-mp5 drew them indoors, rt-fog-mist-3. Run-I139Tour -RowsFile -NoReference.
+lothric=743,280
+ariandel=923,412

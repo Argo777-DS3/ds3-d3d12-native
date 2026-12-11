@@ -1,0 +1,6 @@
+# mist-place-rows.txt without the High Wall and Farron Keep (their levels by place): the rt-fog-mist-3 arm.
+settlement=383,313
+irithyll=623,280
+lothric=743,280
+ariandel=923,412
+cemetery=263,313

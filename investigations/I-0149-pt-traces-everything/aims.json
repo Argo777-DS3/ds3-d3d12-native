@@ -1,0 +1,6 @@
+{
+  "m30": {"point": "-62.5 42.7 -9.4", "eye": "-12.674 42.653 -13.409", "title": "caméra tenue, œil fixé"},
+  "road": {"point": "-17.9 -212.3 -630.7", "eye": "0.482 -212.264 -677.184", "title": "caméra tenue, œil fixé"},
+  "m37glass": {"point": "710.0 -100.0 -1062.0", "eye": "730.201 -119.130 -1078.816", "title": "caméra tenue tournée vers le verre, œil fixé"},
+  "m37glassoff": {"point": "710.0 -100.0 -1062.0", "eye": "730.201 -119.130 -1078.816", "title": "caméra tenue tournée vers le verre, œil fixé, corps décalé de 3 cm"}
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "I-0143",
+  "title": "ROADMAP workstream 7 step 3: the families without a material in the rays (Les familles sans mat\u00e9riau dans les rayons)",
+  "capability": "C3",
+  "state": "complete",
+  "owner": "R (Opus 5.5 high)",
+  "created_at": "2026-11-25T01:27:57Z",
+  "updated_at": "2026-11-25T11:30:00Z",
+  "budget": {
+    "iterations_max": 6,
+    "iterations_used": 5
+  },
+  "stop_reason": "complete"
+}

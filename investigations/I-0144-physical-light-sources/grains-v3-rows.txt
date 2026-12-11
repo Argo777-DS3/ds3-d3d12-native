@@ -1,0 +1,3 @@
+# D-0339 F6, the grains v3 (Thomas 2026-12-06 03:03: the chapel's film showed nothing, the character outside; a dark closed interior): the Cleansing Chapel and the Irithyll Dungeon (dust-closed-rows.txt). Run-I139Tour -RowsFile, -Film.
+chapel=503,313
+dungeon=683,280

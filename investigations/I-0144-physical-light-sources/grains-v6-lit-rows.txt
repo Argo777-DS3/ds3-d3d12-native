@@ -1,0 +1,2 @@
+# D-0339 F6, the grains v6 refilmed lit (Thomas 2026-12-06 07:36: « la zone est dans le noir »): the Grand Archives' hall, its window's beam (teleported), build-a8h (v6's code). Run-I139Tour -RowsFile, -LookSweep 2,-300,2 -Film 15.
+archives-hall=743,379@-175.8,66.1,212.4

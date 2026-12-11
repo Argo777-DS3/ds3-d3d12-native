@@ -1,0 +1,49 @@
+{
+  "first_retained_investigation": 50,
+  "authorized_by": "Thomas",
+  "date": "2026-10-09",
+  "external_store": "C:/Users/User/Desktop/DS3_evidences",
+  "policy": "Only I-0050 and later evidence is retained locally, including retired worktree evidence. Identical archived copies are removed after SHA-256 comparison; unique files are consolidated and different versions retained. Historical references remain for provenance and do not imply local availability.",
+  "audit": "_maintenance/cleanup-20261008.jsonl",
+  "raw_capture_cleanup": {
+    "authorized_by": "Thomas, C: disk cleanup and explicit objection to 300 GB of evidence, 2026-10-09",
+    "investigations": "I-0050 through I-0065 only; I-0066 excluded",
+    "removed_extensions": [".bin", ".dds", ".tpf", ".flver", ".dcx", ".cso", ".dxbc", ".dmp", ".raw"],
+    "preserved": "Reports, manifests, measurements, logs, comparison images, scripts and source files. I-0065/artifacts/capture-host-test retained as a source-referenced regression fixture.",
+    "limitation": "Historical raw captures are no longer fully replayable. Existing provenance describes the original observations, not present artifact availability. Do not recreate removed captures automatically.",
+    "audit_directory": "C:/Users/User/Desktop/C-cleanup-20261009"
+  },
+  "build_intermediate_cleanup": {
+    "authorized_by": "Thomas, the repository audit (« J'approuve tout », 2026-10-25 21:29 Paris)",
+    "date": "2026-10-25",
+    "removed": "13,155 compiler object files (.obj, 33.2 GB) in 121 build folders whose newest object was older than 48 hours (D-0142: build intermediates are disposable). The modules (.dll), symbols (.pdb) and logs of those folders stay.",
+    "audit": "_maintenance/cleanup-20261025-obj.jsonl (one line per removed file: path, bytes, last write)",
+    "protected": "I-0066/artifacts/game-bootstrap-build is the launcher's build (tools/Launch-DS3-DX12.ps1 copies it): never cleaned. A build folder younger than 48 hours belongs to a thread at work: never cleaned."
+  },
+  "wave1_raw_image_cleanup": {
+    "authorized_by": "Thomas (« oui images », 2026-10-25 21:58 Paris)",
+    "date": "2026-10-25",
+    "removed": "The raw images (.rgba, .rgba16f, .r16, .raw; 34.5 GB) of the 643 wave-1 native runs of I-0066 dated 2026-10-09 to 2026-10-19, the wave-1 cycle being closed (D-0194, D-0142). Their PNG comparison pictures, logs and measures stay; the 48 original Reference runs and every wave-2 run were not touched.",
+    "list": "_maintenance/Remove-Wave1RawImages-20261025.csv (the runs) and Remove-Wave1RawImages-20261025.ps1 (the script)",
+    "audit": "_maintenance/cleanup-20261025-raw-images.jsonl (one line per removed file; two runs of the script overlapped, so a few lines are interleaved)"
+  },
+  "disk_cleanup_20261108": {
+    "authorized_by": "Thomas, the C: disk diagnosis (he ran the command himself, 2026-11-08 23:4x Paris)",
+    "date": "2026-11-08",
+    "removed": "Tiers A, A2, B, C and D of _maintenance/Remove-DiskCache-20261108.csv: every compiler object (.obj) of the build folders, the whole build folders older than 48 hours, and the raw frames of the runs (complete investigations, then those still active, older than 48 hours; about 394 GB, 181,504 files). Thomas also deleted, by his own command, the 3,435 run save backups of ~/.ds3-i0039-backups older than 7 days (55.5 GB; witness, Alpha, thomas-*, original-* and i65-* saves kept). The launcher's build, the i66-* reference runs, i100-tr7-night, runs named original or reference, PNG, MP4, JSONL and logs were not listed.",
+    "audit": "_maintenance/cleanup-20261108.jsonl (one line per removed file: tier, path, bytes, last write)"
+  },
+  "rotation": {
+    "authorized_by": "Thomas (« oui » to the four disk guards, 2026-11-08 23:37 Paris), D-0260",
+    "rule": "scripts/Clear-DiskCache.ps1 -Apply at each merge into main and whenever C: has under 100 GB free: build folders (ds3-build.marker, or an older Build-GameBootstrap build.cmd naming game_bootstrap_ctl; never one holding a REPORT, manifest, provenance, baseline or startup.jsonl at any depth) whose newest file is older than 48 hours, Run-StartupTrace's last-used.txt counting as a use, never one the repository's Markdown links into, one holding keep.txt or listed in _maintenance/rotation-keep.txt (the launcher's I-0066/artifacts/game-bootstrap-build excepted; a whole folder goes, its .pdb with it, so older crash dumps of that build lose their symbols) and the runs' raw frames older than 2 days (7 until D-0345, 2026-12-08; the runs' leftover 10 MiB zero-filled DL*.tmp in TEMP with them, very likely the game's; run folders made on D:/DS3_evidences behind junctions since D-0345 and read there under the same relative paths; i66-* references, i100-tr7-night and runs named original or reference excepted). Run save backups beyond the newest 100 move to D:/DS3-save-backups-archive, hash-checked, never deleted.",
+    "audit": "_maintenance/cleanup-rotation.jsonl"
+  },
+  "disk_cleanup_20261208": {
+    "authorized_by": "Thomas, the C: disk study (2026-12-08 05:22 Paris: « J'approuve tout sauf pour ER qui reste dans C/, j'approuve aussi les suppressions effectuées par toi »; 05:24: « Oui tu peux supprimer »), D-0345",
+    "date": "2026-12-08",
+    "removed": "With C: at 6.9 GB free. The rotation at 2 days (scripts/Clear-DiskCache.ps1 -Apply, 05:3x Paris): 173.6 GB deleted, 172.6 GB of raw frames older than 2 days and 1.1 GB of three build folders over 48 h, and the 1,564 leftover DL*.tmp in TEMP (15.3 GB, very likely the game's). Item 4 (Cleanup-20261208.ps1): in two runs, 05:36:37 to 05:37:09 (5,342 files, 9.7 GB, by a first version of the script that was not kept and stopped when the concurrent rotation removed a build folder it was reading) and from 05:37:45 (1,034 files, 2.2 GB, by the kept version, which skips folders removed meanwhile): 6,376 binaries (.dll .exe .pdb .obj .lib .ilk .exp .dxil .cso, *.dxil.h) of build folders whose newest file was older than 7 days, 11.9 GB counted per link, about 8.3 GB with hard links counted once; folders kept from the rotation by links or reports, or outside its scope (_studies/security-audit, which it skips); keep.txt, protected names and the launcher's build spared (rotation-keep.txt does not exist), their reports, journals and pictures kept. Item 5: the PIX captures (.wpix) of I-0140/t48/build-a and I-0140/t47/pix (12 files, 22.9 GB). Outside the store: the NVIDIA driver's shader cache (201 files, 14 GB; 10 files in use left) and a Windows SDK installer's temp extraction (3.7 GB). About 241 GB deleted in all; with the compression running at the same time, C: had 267.5 GB free at 05:39.",
+    "compressed": "The store's text files (.jsonl .json .txt .csv .log .tsv .h, 64 KiB or more, a day old; 20,049 files, 82 GB) NTFS-compressed in place by scripts/Compress-EvidenceText.ps1 (same paths and bytes for readers, compact /u undoes it): its first run reported at most 9,480 files (counted by compact's exit code, which hides a failed file; 8,572 found compressed afterwards) before a lane's build stopped it; to be resumed by hand.",
+    "audit": "_maintenance/cleanup-20261208.jsonl (items 4 and 5), _maintenance/cleanup-rotation.jsonl (the rotation); the study's tables and outputs in _studies/disk-c-20261208",
+    "report": ".project/studies/disk-c/REPORT.md"
+  }
+}

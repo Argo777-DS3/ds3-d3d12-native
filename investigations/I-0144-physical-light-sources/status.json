@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "I-0144",
+  "title": "ROADMAP workstream 12: physical light sources and the traced volumetric fog (Les sources de lumière physiques et le brouillard tracé)",
+  "capability": "C3",
+  "state": "active",
+  "owner": "Opus 5.5 (workstream 12, D-0315)",
+  "created_at": "2026-11-25T13:04:10Z",
+  "updated_at": "2026-11-29T16:40:00Z",
+  "budget": {
+    "iterations_max": 8,
+    "iterations_used": 4
+  },
+  "stop_reason": null
+}

@@ -1,0 +1,2 @@
+# D-0339 F3's RCA, the medium's Col0 (runs fm12, fm13; build-a8i): the High Wall alone, mist-rows.txt's press; rt-fog-view-9 (the column centre's Col0) then the strong mist's picture. Run-I139Tour -RowsFile.
+highwall=323,280

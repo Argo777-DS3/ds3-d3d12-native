@@ -1,0 +1,2 @@
+# D-0339 F3 v3, the mist by place (Thomas 2026-12-06 14:55): the Road filmed facing its trees (Thomas: fm19's film « figé », its hold on a rock wall): Run-I139Tour -RowsFile -LookSweep 1,-300,2 -Film 12 (the camera left at sweep-1, the shafts' view).
+road=443,280

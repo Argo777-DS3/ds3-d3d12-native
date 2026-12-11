@@ -1,0 +1,5 @@
+# D-0339 F5/F6 (the coordinator's ask 2026-12-05 21:02: the Grand Archives with its windows' beams): the Grand Archives' bonfire (Eta's Travel
+# 743,379: the walled courtyard, openness 0.10, i144-fs4), then the player placed inside (m34_01's MSB regions 341000_0000 and _0100, the
+# teleport frame; Run-I139Tour's « @x,y,z »).
+archives-hall=743,379@-175.8,66.1,212.4
+archives-stair=743,379@-194.0,72.5,191.8

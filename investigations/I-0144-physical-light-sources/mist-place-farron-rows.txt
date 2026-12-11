@@ -1,0 +1,2 @@
+# Farron Keep at level 1 (rt-fog-mist), against its level 3 by place.
+farron=443,412

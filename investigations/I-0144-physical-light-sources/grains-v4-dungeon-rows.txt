@@ -1,0 +1,2 @@
+# D-0339 F6, the grains v4: the Irithyll Dungeon, its film facing the bonfire's flame (Run-I139Tour -RowsFile, -LookSweep 1,-300,2 -Film 15; i144-fg4's sweep-1 view).
+dungeon=683,280

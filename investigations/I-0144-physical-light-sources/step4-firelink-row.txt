@@ -1,0 +1,3 @@
+# I-0144 12.1 step 4: Firelink Shrine by the Travel menu's bottom row on the tab it opens on (the Cathedral's, Eta's save): the
+# Cemetery tab's first row (263,280) is highlighted but never travels (i139-t1, i144-s4e). 503 the Cathedral tab, 581 the bottom row.
+firelink=503,581

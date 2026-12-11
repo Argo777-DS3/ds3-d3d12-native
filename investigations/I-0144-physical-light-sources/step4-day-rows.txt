@@ -1,0 +1,8 @@
+# I-0144 12.1 step 4, the day state natively (day-ceremony.flag: the eclipse maps m30_00, m30_01, m31_00, m33_00, m34_01, m35_00
+# read as their first visit's, native only): the tour's rows on those maps, the presses of step4-eclipse-rows.txt.
+highwall=323,280
+settlement=383,313
+road=443,280
+farron=443,412
+cathedral=503,280
+lothric=743,280

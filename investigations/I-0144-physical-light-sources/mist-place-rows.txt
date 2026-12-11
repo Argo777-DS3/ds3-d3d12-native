@@ -1,0 +1,8 @@
+# D-0339 F3 v3, the mist by place: the other places for Thomas's choice on sheets (the default, by place, and rt-fog-mist-3), step4-eclipse-rows.txt's presses, the s4e originals (same press and sweep); the High Wall (level 1 by place) and Farron Keep (m33_00: the Road's level 3) check the place rows. Run-I139Tour -RowsFile -NoReference.
+highwall=323,280
+farron=443,412
+settlement=383,313
+irithyll=623,280
+lothric=743,280
+ariandel=923,412
+cemetery=263,313

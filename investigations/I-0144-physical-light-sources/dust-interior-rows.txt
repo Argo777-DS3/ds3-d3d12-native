@@ -1,0 +1,4 @@
+# D-0339 F5/F6 (Thomas 2026-12-05 18:30: dust in closed dark interiors): closed interiors at a bonfire (zones-bonfires Z01, Z25, Z43; x 263 + 60 (tab - 1), y 280 + 33 (row - 1)).
+firelink=263,280
+chapel=503,313
+dungeon=683,280

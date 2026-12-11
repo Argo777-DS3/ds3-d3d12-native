@@ -1,0 +1,3 @@
+# D-0339 F6, the fine grains (Thomas 2026-12-06 00:24): the Grand Archives' hall (teleported, its window's beam) and the Cleansing Chapel's altar; each with -Film 15.
+archives-hall=743,379@-175.8,66.1,212.4
+chapel=503,313

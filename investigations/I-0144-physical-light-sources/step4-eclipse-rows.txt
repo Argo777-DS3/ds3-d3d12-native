@@ -1,0 +1,20 @@
+# 12.1 step 4 (D-0181), the eclipse state (Eta's save): tranche 5i's sixteen zones (i144-sz1's presses, their alphacast-args.json),
+# Firelink Shrine and the Ariandel chapel (I-0139 tranche1-half*.txt). Run-I139Tour -RowsFile.
+firelink=263,280
+cemetery=263,313
+highwall=323,280
+settlement=383,313
+road=443,280
+farron=443,412
+cathedral=503,280
+irithyll=623,280
+anorlondo=623,478
+profaned=683,313
+lothric=743,280
+peak=803,280
+kiln=863,280
+snowfield=923,280
+ariandel=923,412
+dregheap=983,280
+lookout=1043,280
+streets=1043,346

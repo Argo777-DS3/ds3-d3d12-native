@@ -1,0 +1,4 @@
+# D-0339 F6, the grains v6 at true interior points of the Grand Archives (the DSMapStudio thread, checked in game, 2026-12-06 13:08; its sheet evidence/I-0066/artifacts/dsms-archives-points-sheet.jpg): the ground-floor library, the high candle room (its door open on the sky), the shelves under the hall's stained glass. Run-I139Tour -RowsFile, -LookSweep 2,-300,2 -Film 15, with and without rt-fog-covered.
+archives-candles-low=743,379@-236.2,77.8,171.4
+archives-candles-high=743,379@-176.6,114.6,247.4
+archives-glass-hall=743,379@-216.7,77.0,179.5

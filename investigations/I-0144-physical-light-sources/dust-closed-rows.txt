@@ -1,0 +1,3 @@
+# D-0339 F5/F6: the closed interiors that arrive (i144-fs2: the Firelink row stays in the travel menu, the save starts at Firelink): Z25 Cleansing Chapel, Z43 Irithyll Dungeon.
+chapel=503,313
+dungeon=683,280

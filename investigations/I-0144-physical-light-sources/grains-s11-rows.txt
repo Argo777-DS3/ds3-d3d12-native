@@ -1,0 +1,6 @@
+# 12.1 suite 11 (the grains only indoors, FogPointRoofed): two outdoor points of the Grand Archives (its bonfire in the walled courtyard; the old « hall », 341000_0000, in the courtyard by geometry, run i144-fg12's grains in its beam) and fg13's three interior points (LIVE-RUN-NOTES « Interiors by geometry »). Run-I139Tour -RowsFile -NoReference -NoKeep -LookSweep 2,-300,2 -Film 15, rt-fog-dust-2,rt-fog-motes-fine,rt-fog-covered.
+archives-bonfire=743,379
+archives-hall=743,379@-175.8,66.1,212.4
+archives-candles-low=743,379@-236.2,77.8,171.4
+archives-candles-high=743,379@-176.6,114.6,247.4
+archives-glass-hall=743,379@-216.7,77.0,179.5

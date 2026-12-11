@@ -1,0 +1,2 @@
+# D-0339 F3, the mist on the forward-drawn foliage (rt-fog-mist-2 with rt-fog-forward, run fm6): the High Wall alone, mist-rows.txt's press. Run-I139Tour -RowsFile.
+highwall=323,280

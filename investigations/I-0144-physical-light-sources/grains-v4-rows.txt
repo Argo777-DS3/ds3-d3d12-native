@@ -1,0 +1,3 @@
+# D-0339 F6, the grains v4 (Thomas 2026-12-06 05:39: sharp, dense, compact, many; the coordinator: lit only in the beam or by the flame): the Cleansing Chapel (the bonfire behind, the film's view after a 2-turn sweep) and the Grand Archives' hall (its window's beam, teleported). Run-I139Tour -RowsFile, -LookSweep 2,-300,2 -Film 15. The Irithyll Dungeon apart: dungeon=683,280 with -LookSweep 1,-300,2 (its film facing the bonfire's flame).
+chapel=503,313
+archives-hall=743,379@-175.8,66.1,212.4

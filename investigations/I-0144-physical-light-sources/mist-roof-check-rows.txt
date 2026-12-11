@@ -1,0 +1,6 @@
+# D-0339, the mist and the banks none under a roof (FogCellCovered from the seen air, 0e6c761a2): open facades, Farron Keep's banks among ruins and two great halls at the default (by place), against i144-mp4 (build-a9d, no roof test). Run-I139Tour -RowsFile -NoReference.
+highwall=323,280
+farron=443,412
+settlement=383,313
+lothric=743,280
+ariandel=923,412

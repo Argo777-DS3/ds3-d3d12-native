@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "I-0148",
+  "title": "Workstream 12.2: the RT picture's leftovers (Les restes de l'image RT)",
+  "capability": "C3",
+  "state": "active",
+  "owner": "lane B (Opus 5.5 high)",
+  "created_at": "2026-12-04T04:04:21Z",
+  "updated_at": "2026-12-04T16:30:00Z",
+  "budget": {
+    "iterations_max": 12,
+    "iterations_used": 8
+  },
+  "stop_reason": null
+}
