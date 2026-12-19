@@ -1,0 +1,23 @@
+{
+  "comment": "The one executable every address, name and export of this project is valid for (D-0367; K-0001, K-0002). The kit refuses any other.",
+  "game": "Dark Souls III",
+  "steam_app_id": 374320,
+  "steam_build_id": 10167187,
+  "executable": {
+    "file": "DarkSoulsIII.exe",
+    "file_version": "1.15.2.0",
+    "bytes": 88960032,
+    "sha256": "EF5E07C55222F14FFDDECF2C724A0C2A95CEF0D4DA0E075B0DE0BB108B69498C",
+    "image_base": "0x140000000"
+  },
+  "ghidra": {
+    "version": "12.1.4",
+    "project_name": "DS3_1_15_2_kit",
+    "decompile_timeout_seconds": 180
+  },
+  "java": "JDK 21",
+  "names": "symbols/ds3-1.15.2.names.tsv",
+  "cited": "symbols/ds3-1.15.2.cited.txt",
+  "reference_sums": "check/SHA256SUMS.out.txt",
+  "reference_xrefs_sets": "check/XREFS-SETS.out.txt"
+}

@@ -1,0 +1,288 @@
+# scripts/Find-GameBytes.py: byte runs found in DarkSoulsIII.exe that were read and are not the game's code (D-0366). One per line:
+# the SHA-256 of the run's bytes (of a DECOMPILER line, stripped; FILE:<SHA-256> of a whole public file, unmodified), the file
+# where it was read, the reason (required: a line without one is refused). No byte is written here.
+373CEEABEEF917C21A4F6BF254CDE24138C7027C2A5FC3E7EB1DC775EC2A390C	native/frame/ffx_observe.cpp	our observer stub's own stack reservation (0xA8 bytes taken from the stack pointer), a common encoding
+998635309EE81E9070DC3F5D550F5CCA71E6701FEC857827D0D3ABF30FC9A465	native/frame/ffx_observe.cpp	our observer stub's own stack release (0xA8 bytes given back), a common encoding
+ED68FF611CC65FEB0B9B66149B34215EE17321AFFA2AE83F20FF83DA09B1C4A4	native/frame/ffx_observe.cpp	our observer stub's own unwind information, written to its frame
+58A97C0A90E0BF75F944086C24EA0875B369C8D1775ED16590A1841F4BCB9D09	investigations/I-0144-physical-light-sources/study/CENSUS-DS3-LIGHT-FOG.md	a list of param ids (10 to 19), not bytes
+08BB80D22731AFF88DA41CAC5D277E60F7332797E496CA6DF3F0F859A61F8CC8	investigations/I-0144-physical-light-sources/study/CENSUS-DS3-LIGHT-FOG.md	a list of param ids (10 to 15), not bytes
+8FC9F3B191DBB36D5CB9124AD86626B9A6DC9637264F6FC2F98B4ED70203C84A	investigations/I-0067-static-menus-subsystems-map/QUALITY-OBJECT-NATIVE.md	the quality object's observed setting values (game data, small integers), not code
+6BAE9EF1CBB73C6A670C048AB6B1CB6788522E6AE90DD05C86F77D33D85DC96A	investigations/I-0067-static-menus-subsystems-map/QUALITY-OBJECT-NATIVE.md	the quality object's observed setting values (game data, small integers), not code
+006413EC96222B34D4BF68CA36284AA87FBFE13FB778C218D3669257F1A806F5	native/content/decal_constants_test.cpp	run-time memory dump of a decal object/view/manager/batch (pointers, floats, game data) as test input
+01DFDF261F5B2C6692FDD4FB8643DA1708EB711838FEABFD7D5A15446CFB18EC	native/frame/game_quality_object_test.cpp	expected quality-settings object bytes (game data)
+03A12CB6206713A7EAE7B55502AE0CCD56CA53659A474028A1FD2D31C1AE3B3E	investigations/I-0144-physical-light-sources/suite-12/bc6h.py	BC6H partition/bit-width tables ported from public bcdec
+08A784B84017FB32B1479C97575EA309C215411AECFDFD044850D89A761913AA	investigations/I-0144-physical-light-sources/suite-12/bc6h.py	BC6H partition/bit-width tables ported from public bcdec
+0DCDA047DFD41A6597740B3201B61AFB5B3110449FBDFD6CDEAC583FB1DF2890	native/content/sampler_bank.h	sampler description fields (data)
+0DDF5B59731384043F43154B95E696C5C1A70692039B2BA15AA2F39A7054F9E4	investigations/I-0066-independent-native-startup/D3D12-PHASE-G-GRAPHICS-OPTIONS-SHEET.md	small-number graphics-option level lists in a table (data)
+203CF41FCF0C8218BC4D1146AC4530F4B6FF1ECDDE34910F65CB9CB097DA34E0	investigations/I-0067-static-menus-subsystems-map/QUALITY-OBJECT-NATIVE.md	observed quality-settings object bytes (game data, our own words)
+2B6511E379713CB4E1444044688FC8FCA9DE3C85EBBDB030224D992D3DE86ABB	native/frame/rt_scene_test.cpp	small-number test matrix rows
+2BFB4629808B55D61049726C9E20F1FC513BE4E669C501A52107BA9BA27E7846	investigations/I-0144-physical-light-sources/suite-12/bc6h.py	BC6H partition/bit-width tables ported from public bcdec
+2F8BD8D967D5A1366F6F343D598204D07C08304A9C1CA51D69D73BB204F326EE	investigations/I-0067-static-menus-subsystems-map/QUALITY-OBJECT-NATIVE.md	observed quality-settings object bytes (game data, our own words)
+327F7F1F34A9DDDF312F5A1ACB39BA48BDD44B278406D09EEF27546BCFC36DC1	native/content/sampler_bank.h	sampler description fields (data)
+37DA2015394B2F7E1F3E24A19608D2C8161A4A13D9B332F6FB7ABC91C103D186	investigations/I-0067-static-menus-subsystems-map/QUALITY-OBJECT-NATIVE.md	observed quality-settings object bytes (game data, our own words)
+3991704A1FAC98B8683C54F791112FF2288C4078F228F2BEC018E0ACC308C2E7	investigations/I-0144-physical-light-sources/suite-12/bc6h.py	BC6H partition/bit-width tables ported from public bcdec
+3B3676F490E4AC9B8DD8D1412BFAEEC380C2850A500B841DCD6CDB215CA0097A	investigations/I-0138-modern-post-chain/ER-TONEMAP-HDR.md	8-byte constant in prose of a study note (not code)
+47CECC0119400C8FF67D42095E4E8B776CE6B2764F1138D4C196D001793D10BF	investigations/I-0067-static-menus-subsystems-map/QUALITY-OBJECT-NATIVE.md	observed quality-settings object bytes (game data, our own words)
+4878A174EA023EE99A51D8F0BA6E8EA27BFE36128683CC311B63699A82832687	investigations/I-0067-static-menus-subsystems-map/QUALITY-OBJECT-NATIVE.md	observed quality-settings object bytes (game data, our own words)
+4BC5A69584E176CF52E39918C1551088928D9CD8569A18DA855C5994D5DF85E6	native/frame/yebis_motionblur_test.cpp	small-number test matrix
+4C4B6A3BE1314AB86138BEF4314DDE022E600960D8689A2C8F8631802D20DAB6	investigations/I-0113-open-gaps/Convert-GBuffer.py	PNG signature + IHDR (public file format) in a PNG writer
+4DC4D51722F0E24A16424659BCA817D3D584E03769C193E5481DE820E03DA501	investigations/I-0144-physical-light-sources/suite-12/bc6h.py	BC6H partition/bit-width tables ported from public bcdec
+4ED386200EB140649A1F02F20AE57465985EBC5B3A561858906589A82B3964CD	native/content/decal_constants_test.cpp	run-time memory dump of a decal object/view/manager/batch (pointers, floats, game data) as test input
+56E14879E9375E101CC3F7D1E730900268E5EFDE4B177036A6EDA9E2BC95AC5A	native/frame/game_quality_object_test.cpp	expected quality-settings object bytes (game data)
+5CDAA18E2606BBFB2FD7EA36577961F03D23CE94113D3CA235BC49AF5EF11C0B	native/frame/game_quality_object_test.cpp	expected quality-settings object bytes (game data)
+5DF9B0792919CBE247E0BCF7D8148F333AA5C7F4A3D446012EBEDC0B389A3ED1	native/content/decal_constants_test.cpp	run-time memory dump of a decal object/view/manager/batch (pointers, floats, game data) as test input
+5F895C8094AA69B943E1C4222B0D3C4DD5276107153CA078C7C0CEDB08D83B35	investigations/I-0144-physical-light-sources/suite-12/bc6h.py	BC6H partition/bit-width tables ported from public bcdec
+61A07CC848AB0F4FADFD0359D4D865D854AADD92AD460C5F724E39AB56626E4A	investigations/I-0144-physical-light-sources/suite-12/bc6h.py	BC6H partition/bit-width tables ported from public bcdec
+64258DE39BDDF05CB237640184526C3B9F8C85BC809FDE3D0279995655C1FD59	investigations/I-0144-physical-light-sources/suite-12/bc6h.py	BC6H partition/bit-width tables ported from public bcdec
+6705D1210F5220904DD13B7754A87A45179E690578CA172AAAF664E14FD108F7	native/frame/game_quality_object_test.cpp	expected quality-settings object bytes (game data)
+68477C151D89FB0C119E371784635EFC31706CEE396EB8C9C7303F774557AC54	investigations/I-0077-engine-collect-120/ER-STUDY.md	data bytes of default flags at a data address (prose)
+74A22D874662A70B49DBF03A182FFB7571B0FB5220B8C7216BAD4911B6E78D1C	investigations/I-0144-physical-light-sources/suite-12/bc6h.py	BC6H partition/bit-width tables ported from public bcdec
+7502C56ADF36D4A532308BAAC944E878C075879302111EFDFC7E0DF496F4FC8A	investigations/I-0144-physical-light-sources/suite-12/bc6h.py	BC6H partition/bit-width tables ported from public bcdec
+752525BC73A723F3032C62B821FDF06D2479F6FF6B2A4179BE07A7A6711DDE2F	investigations/I-0132-rt-optimisation-zones/study-r12-tools/bcdec.py	BC6H/BC7 partition/anchor tables (public bcdec library data)
+75C71AA2BE8057CBAE3FF4AC1E35F9748BC95CA0946664E68943E6DF0A527006	investigations/I-0068-static-yebis-ffx-lights-spec/EFFECTS-PHASE2-E01-E02-NATIVE.md	sampler description fields (data) in prose
+8096CA154DF308334B7FB596368E7757449439B0C119C41221E46711896CC5A0	investigations/I-0144-physical-light-sources/suite-12/bc6h.py	BC6H partition/bit-width tables ported from public bcdec
+82AED22DD29A6204D6F99AA2982EB421814C5C18CFFCFEBDA5AD0436C8A97A68	investigations/I-0067-static-menus-subsystems-map/QUALITY-OBJECT-NATIVE.md	observed quality-settings object bytes (game data, our own words)
+833855F2ED63C036D2FF2BC3B5C0458CF8772E26E39A104EBA819040E17A7934	native/frame/game_model_preparation_test.cpp	small-number test camera matrix
+86BBC4BF79BA61E8C5214BFD425978DE46223A3DE2B3EB4ED13F36C04C60F6B4	investigations/I-0144-physical-light-sources/suite-12/bc6h.py	BC6H partition/bit-width tables ported from public bcdec
+8ACC125B494F5B18EE1D918A2A08DE45E891524F28C36E106432486D7A6C954A	investigations/I-0144-physical-light-sources/suite-12/bc6h.py	BC6H partition/bit-width tables ported from public bcdec
+95E6587BB1B3CF4917C63504169061CA71BA154914645B3F39C9665F670F0DBE	investigations/I-0067-static-menus-subsystems-map/QUALITY-OBJECT-NATIVE.md	observed quality-settings object bytes (game data, our own words)
+981A531CC5F1A7534E173D029F60B22CC4384A5A09B2BD1CD728BAC786813FB9	investigations/I-0067-static-menus-subsystems-map/QUALITY-OBJECT-NATIVE.md	observed quality-settings object bytes (game data, our own words)
+996DB20530B7F59BE8AC392DD11D08F047A7A4B38C75D171AE00D96E81450A61	investigations/I-0144-physical-light-sources/study/CENSUS-DS3-LIGHT-FOG.md	lists of small zone/light ids (data)
+9A40A5F0D6522B501BBFB81EF38EFFA29B546DF792497AB07AD67C75FE9EC7C8	native/frame/model_pose_test.cpp	small-number test matrix rows
+9DC513D594DE9567C946A8E1558AD37ADB0C649F4D9BBCE0F632BC8A018F6A6B	investigations/I-0144-physical-light-sources/suite-12/bc6h.py	BC6H partition/bit-width tables ported from public bcdec
+A3C8901720D881C43C6FE8BAF204141631594718345EBD90C99BD492C63CE5F5	investigations/I-0144-physical-light-sources/suite-12/bc6h.py	BC6H partition/bit-width tables ported from public bcdec
+AAF4E0532BB60304B228806F763A7A9060114FB43B1144BF11E45C56507D53BD	native/frame/game_quality_object_test.cpp	expected quality-settings object bytes (game data)
+B0E9EAF7F6B13D7D6C235AF0E338CD5DE877BDAACAFE23A10829C126160996EB	investigations/I-0132-rt-optimisation-zones/study-r12-tools/bcdec.py	BC6H/BC7 partition/anchor tables (public bcdec library data)
+B274EFF6BAE952AC58891C37E14DED2F5E6B9533924C072DD2CBDC9EF43AB102	investigations/I-0144-physical-light-sources/suite-12/bc6h.py	BC6H partition/bit-width tables ported from public bcdec
+B56E522E49228EFF1E51310E0D2A6250CE74982CF21FA435A945789D508E7E1A	native/frame/game_quality_object_test.cpp	expected quality-settings object bytes (game data)
+B6392417D7D8A9D39A00BF5C2BCBAF901DCBCADE651464BF1D48DA7B19EE8567	native/world/yebis_glare.h	small register-index lists (our own constant table)
+B936C131C6773780C0EE3674D1F621542B824735B5809F50E5AD8EE832024E8F	investigations/I-0144-physical-light-sources/suite-12/bc6h.py	BC6H partition/bit-width tables ported from public bcdec
+BD466776C12B6F63E55D377DF7CFD07167FFA0163E5C7E008F107E46BA3F060E	investigations/I-0144-physical-light-sources/suite-12/bc6h.py	BC6H partition/bit-width tables ported from public bcdec
+C38AB2917429AEE425ED0E42FCD1FA5FD10A124082C6B3656AAC16E1E6D8AEFB	native/frame/game_quality_object_test.cpp	expected quality-settings object bytes (game data)
+C922F9E0BD0D1173A9ABBB44613DFC52F4D27E4637D7259399D2B01DD7FA2D22	investigations/I-0144-physical-light-sources/suite-12/bc6h.py	BC6H partition/bit-width tables ported from public bcdec
+CBDD4654BCCAAFB03ABAE3E7F352962199A2EE5A920CB3DD0C0444585DBC3B7B	native/frame/game_quality_object_test.cpp	expected quality-settings object bytes (game data)
+D22FFFEB9C9F0B3A533D4823C4CD4DB64C3096DEC301F7EC11163590C28316F7	investigations/I-0066-independent-native-startup/D3D12-PHASE-G-GRAPHICS-OPTIONS-SHEET.md	small-number graphics-option level lists in a table (data)
+D316FAB3618C7B5FF107A8537FC9DD63B5A0D480BD9B79401DC44B08E62569D6	investigations/I-0067-static-menus-subsystems-map/QUALITY-OBJECT-NATIVE.md	observed quality-settings object bytes (game data, our own words)
+D5B66EF8F4AC548C1631F417A952B355D971389F21506CFB0B1B4A79D6B3EDCD	investigations/I-0067-static-menus-subsystems-map/QUALITY-OBJECT-NATIVE.md	observed quality-settings object bytes (game data, our own words)
+E20F44EB9758F94E8BA7C7250E1D26C11F849117C06A58039669D6BBFC352AF0	investigations/I-0144-physical-light-sources/suite-12/bc6h.py	BC6H partition/bit-width tables ported from public bcdec
+E46D2EA8F5DC4FAFE11C24BED27326431F7BFEC72C162D6A266056519B8B3C38	investigations/I-0144-physical-light-sources/suite-12/bc6h.py	BC6H partition/bit-width tables ported from public bcdec
+E7F0EAB64F229EDBE6FBBB2C6079E15B4E317ACA40B17025D32EEF7C421EEBF5	native/frame/game_bootstrap/09_model_admission.inc	blend-token lookup table of small numbers (data table)
+E92FA11D5B2A369E20C456D26596F50DF860649F976918DE33A6BC7EAF7ACE45	investigations/I-0144-physical-light-sources/suite-12/bc6h.py	BC6H partition/bit-width tables ported from public bcdec
+EA5BFB9BA3FE4F1E02CA24425BE9EC9495905C3B259CD9317F7E0C561AA4960B	native/world/yebis_glare.h	small register-index lists (our own constant table)
+EC9A684B4F9B7C49BB89D3CD2BFF72CC72F063AFDBBDD32319E8FE5E42D916F8	investigations/I-0144-physical-light-sources/suite-12/bc6h.py	BC6H partition/bit-width tables ported from public bcdec
+EE6A8E3BCD5288BE7D58655B9E768B13AE09E1BBF6436B953B5224D274B647B9	investigations/I-0144-physical-light-sources/suite-12/bc6h.py	BC6H partition/bit-width tables ported from public bcdec
+F7AB6FD8D2E8D11F947980A4E8E442B3ABC582D17F72FA17136EF9A7B9A0F1CA	investigations/I-0144-physical-light-sources/suite-12/bc6h.py	BC6H partition/bit-width tables ported from public bcdec
+FE5C4E4D736A710186D6BA63F2ECDE2E1140622CAF04DCE738487C592500184B	investigations/I-0144-physical-light-sources/study/CENSUS-BTPB-PROBES.md	lists of small zone/light ids (data)
+FED8D446D9ECD7027463DB1A0C3AC586E7DD31C2E659D861DF2EB6393A8F93BE	investigations/I-0144-physical-light-sources/suite-12/bc6h.py	BC6H partition/bit-width tables ported from public bcdec
+FILE:1E14078FC631F6B5691B7DC42FDE83DC913213EC6EDE54CDF68E612D3EAAF385	native/third_party/zlib/adler32.c	the whole file: zlib 1.3.2 upstream, unmodified (SOURCE.json); its CRC and inflate tables are zlib's, which the game also links
+FILE:D8C069D1887197D14E5120C1325CED7D831145EF056DFC2EF7EA3344A6480D23	native/third_party/zlib/crc32.c	the whole file: zlib 1.3.2 upstream, unmodified (SOURCE.json); its CRC and inflate tables are zlib's, which the game also links
+FILE:EE560BD794EB89C35100F975337B81129A8C3CD731C6791658BB79D793E0C894	native/third_party/zlib/inflate.c	the whole file: zlib 1.3.2 upstream, unmodified (SOURCE.json); its CRC and inflate tables are zlib's, which the game also links
+FILE:09C508AF21E4F537DE990EDCB8609F291DE47BB0850D6B3494172CFC7D28CB0A	native/third_party/zlib/inffast.c	the whole file: zlib 1.3.2 upstream, unmodified (SOURCE.json); its CRC and inflate tables are zlib's, which the game also links
+FILE:BCD5A429031F3218AD3236153F86893B60FF70B69FA19113A7D8DECB00AFD7F8	native/third_party/zlib/inftrees.c	the whole file: zlib 1.3.2 upstream, unmodified (SOURCE.json); its CRC and inflate tables are zlib's, which the game also links
+FILE:E25B8656E95FB94961F14A5F0FC45669F35F024C2437BA23F12BDE0AEF50DDBD	native/third_party/zlib/uncompr.c	the whole file: zlib 1.3.2 upstream, unmodified (SOURCE.json); its CRC and inflate tables are zlib's, which the game also links
+FILE:AB83ECEBD49525F8A15AA751D058D57DCAD7F101682E69B233A62AFEEFC35C5B	native/third_party/zlib/zutil.c	the whole file: zlib 1.3.2 upstream, unmodified (SOURCE.json); its CRC and inflate tables are zlib's, which the game also links
+FILE:AA5D046FE1C26C0FCE240EBFE014D2110A447A49E59AD5FF83975143D17A46AD	native/third_party/zlib/zlib.h	the whole file: zlib 1.3.2 upstream, unmodified (SOURCE.json); its CRC and inflate tables are zlib's, which the game also links
+FILE:C67A074A7930587FD2A4A16361E3890E9AC691187E57DD5B7A137F3E1A55B8E3	native/third_party/zlib/zconf.h	the whole file: zlib 1.3.2 upstream, unmodified (SOURCE.json); its CRC and inflate tables are zlib's, which the game also links
+FILE:AB17E127AF7CB2355CC8ADB8FEF6B1A360BF6B5F5DABB9AEB258B7F761C63FCE	native/third_party/zlib/inflate.h	the whole file: zlib 1.3.2 upstream, unmodified (SOURCE.json); its CRC and inflate tables are zlib's, which the game also links
+FILE:C9D1F9EE7BD78F9590065DC93EB14B5CFCBFBB28EAF3A990836512446E1A17CD	native/third_party/zlib/inffast.h	the whole file: zlib 1.3.2 upstream, unmodified (SOURCE.json); its CRC and inflate tables are zlib's, which the game also links
+FILE:2E997C7C87F7AA901BA8B4472137BA5A12EA3423AF2A6E4EC4F8EA30F90A460C	native/third_party/zlib/inftrees.h	the whole file: zlib 1.3.2 upstream, unmodified (SOURCE.json); its CRC and inflate tables are zlib's, which the game also links
+FILE:B763C7F8A2613D85827E65BEC8A9F650C51C3A71603BE7E5FF0E2C1837CA7FFA	native/third_party/zlib/inffixed.h	the whole file: zlib 1.3.2 upstream, unmodified (SOURCE.json); its CRC and inflate tables are zlib's, which the game also links
+FILE:5729F6816E505B456A743AA57C25D13DC070EE932E81ACA4FC613F286F85317B	native/third_party/zlib/crc32.h	the whole file: zlib 1.3.2 upstream, unmodified (SOURCE.json); its CRC and inflate tables are zlib's, which the game also links
+FILE:13CE7E0E5A67F5066947D7AAF54E6A33F2F3B3F4059DE6081337D50ECB43DA99	native/third_party/zlib/zutil.h	the whole file: zlib 1.3.2 upstream, unmodified (SOURCE.json); its CRC and inflate tables are zlib's, which the game also links
+FILE:3F5BDBD0F9FF6C41D40218322F6DB855C61130E835A4724DD3B26ABFB5781049	native/third_party/zlib/gzguts.h	the whole file: zlib 1.3.2 upstream, unmodified (SOURCE.json); its CRC and inflate tables are zlib's, which the game also links
+FILE:439C75AB12B340C5362B9D4B08FF05EC3A4D0EB7667A6FFF49A9B16D8795C78E	native/third_party/zlib/LICENSE	the whole file: zlib 1.3.2 upstream, unmodified (SOURCE.json); its CRC and inflate tables are zlib's, which the game also links
+2738B30729159E3798F2B8D35DDE07A2C584027D4B539A5652AA469B77EE7C19	native/frame/game_model_preparation_test.cpp	float bit-pattern constants (data)
+E1713EB6D40417D29303F77CD23C4A0C20DB80037B28B560BBE7C06E73CB8813	native/frame/tess_constants_test.cpp	float bit-pattern constants (data)
+84A62E2744730DF9D3E64945C74418B25021ED8C134D89740D87A1BD9438C25C	native/content/decal_constants_test.cpp	run-time capture of a struct (pointers/floats), data observed at run time
+8A31A40ECAC0CEB4D87B30BD156CA7A547E8E33DC071454B765FBC777D1C34A1	native/frame/game_bootstrap/18_resource_admission.inc	float bit-pattern constants (data)
+FBFA2E7E1F11BB74E6951800A6CFDF48E25C2A99870201671CC0FFC9890F3653	native/content/decal_constants.cpp	float constant table (cos/sin Taylor coefficients) held as data
+9F6480E5C137BCEB9DC6EB4E547D58330529250EB94E787A88F86605350FB364	native/content/decal_constants.cpp	float constant table (cos/sin Taylor coefficients) held as data
+86812C1486AA1373314BAF905911F0677305D5A27304AB6B1C58CAC241A83E1A	native/content/decal_constants.cpp	float constant table (cos/sin Taylor coefficients) held as data
+4D11B7C75920924FA2798B8989C72BCADA86038FA402B4EE9D1CDF1B17ED4970	native/content/model_common_textures.cpp	float constant table (cos/sin Taylor coefficients) held as data
+C9BD566FF095AE19F3B3330F904EBDD7763AB5663BD4DAF1254A8613BE040601	native/content/model_common_textures.cpp	float constant table (cos/sin Taylor coefficients) held as data
+8EF9591FD13D835B2F81A91695E113A0C5FFBA61E7E517105055D0F88CA3A629	native/content/model_common_textures.cpp	float constant table (cos/sin Taylor coefficients) held as data
+F6BB1294DA2F78CD935B01C7656280DF5EAA0439E9D97BC03775825A41A508E4	native/content/sampler_bank.h	sampler description values the game holds as data
+DA60AD6891069AFD8E15EBF06D3CD0B3131B988800380FA526E8819E507B9EB0	investigations/I-0067-static-menus-subsystems-map/MENUS-MAP.md	address/RVA lists, hashes, counts or doc prose numbers (data)
+1FC0D155AC4486F45F3D740CAC2A559DDFEDD8D5F04942145C12FA0F053B2BB1	native/world/light_families.h	UTF-16 Japanese/ASCII name strings as char16_t codes (text data)
+6BAF52F3898369B51E9B1F08C38704DFF633FF3197EA67C87CBC2D722A5870F8	native/world/light_families.h	UTF-16 Japanese/ASCII name strings as char16_t codes (text data)
+2CADAD7A56EE12E21E94CA7875909F3F71914F671383363601D6C77B38396155	native/frame/game_bootstrap/04b_pass_witnesses.inc	identifier text a1,a3..a9 read as hex pairs; coincidence, not bytes
+0533B3436A7D56202F5B81AD54D715C28B6918976080EC2EC51743F10DA566F8	investigations/I-0066-independent-native-startup/YEBIS-WAVE1-READY.md	address/RVA lists, hashes, counts or doc prose numbers (data)
+280B9FF06868B8E10CE5FBE82469B00CEE14D4FE27717CF30E9F739FB6D193F2	investigations/I-0066-independent-native-startup/YEBIS-WAVE1-READY.md	address/RVA lists, hashes, counts or doc prose numbers (data)
+53506BBE5254D09DA1B09468E55BE7C51780ADD73B1E34BFF621C0D79B82B207	investigations/I-0068-static-yebis-ffx-lights-spec/EFFECTS-PHASE1-NATIVE.md	address/RVA lists, hashes, counts or doc prose numbers (data)
+59BAADFB0532F0936186EE987985C433253BED59343C009B7BBC753CB9C561A7	investigations/I-0068-static-yebis-ffx-lights-spec/EFFECTS-PHASE1-NATIVE.md	address/RVA lists, hashes, counts or doc prose numbers (data)
+17EC9C2A9B71EC0AA24C0410AEBA71FA8565807BE19F45D215E9D15ED7F811AC	investigations/I-0068-static-yebis-ffx-lights-spec/FFX-SCENECTRL-NATIVE.md	address/RVA lists, hashes, counts or doc prose numbers (data)
+9550B668A099FDEBE121B4E18F32EED7C959AD8BDF3BBC53ADDB8945CDDF6AEB	investigations/I-0068-static-yebis-ffx-lights-spec/FFX-SCENECTRL-NATIVE.md	address/RVA lists, hashes, counts or doc prose numbers (data)
+581A76C8D1B57796CA7804F32B415C3C3B2D51712A346A4CA3884BC37690E1A4	investigations/I-0069-static-menu-audio-map/SCALEFORM-FILTER-PASSES.md	address/RVA lists, hashes, counts or doc prose numbers (data)
+E802D89CFC2BD8B55B99574FE2B139E463B7FF8C6F72E72618FB11E2DA8DEF37	investigations/I-0069-static-menu-audio-map/SCALEFORM-FILTER-PASSES.md	address/RVA lists, hashes, counts or doc prose numbers (data)
+1712C43A98E14AC6A966C17078F0F2B387B517419EE5A73D0A12E91AF149D0A9	native/frame/effect_system.cpp	struct field values/offsets our code writes (data)
+3C103784236F3EC575FC4B1AE7B2F015A99C9D1120EA1E7250B23FE0FA8F3FA6	native/frame/effect_system.cpp	struct field values/offsets our code writes (data)
+AE8C7AAC65AFF8E4D09800347042262E65444CE902F4CB0E56613FDA77E707BE	native/frame/effect_system.cpp	struct field values/offsets our code writes (data)
+E0F8D865ADCCD1BBC4BFA60CC9F0CC850B95656E011DFFCB4B39ACACCD6A5019	native/frame/effect_system.cpp	struct field values/offsets our code writes (data)
+A2B121A3DF5BE2535B6B8E6F3AF63732B5A36C99D21E9DED3F3BB2CE850AE668	native/frame/effect_system.cpp	struct field values/offsets our code writes (data)
+42EA65AF4D14EC393E4B70ABFE1BBE5D0052725B2105A0981CB81225F87A88C9	native/frame/effect_system.cpp	struct field values/offsets our code writes (data)
+AB2A21AB5E1262D555EEA5678035E8FE3E76542C6B474CC04A16A39D4AA02645	native/frame/game_model_preparation_test.cpp	float bit-pattern constants (data)
+0276FD334C6E649CC113C995A8BD3B2D0809C215CC2BD957CAC39788E41E6F53	native/world/light_families.h	UTF-16 Japanese/ASCII name strings as char16_t codes (text data)
+9983333E0A65C996A3842785F8DBFCA26A7F73C09E54ECA75CE1010CF5632E01	native/world/light_producers.cpp	struct field values/offsets our code writes (data)
+DE38734203C450177F5C15F3337DC97388A396BB5E6AC418E2E86FD88F7EEDE5	native/world/light_producers.cpp	struct field values/offsets our code writes (data)
+575C2A7D2628258C7C49AD061A89DE6F4D84B299B2DE72853A788E96BEBFF670	native/world/light_producers.cpp	struct field values/offsets our code writes (data)
+D866769B56E56E0EE79D9D0666AF5157AEF23C156DFADE0B01E649149E31B510	native/world/light_producers.cpp	struct field values/offsets our code writes (data)
+4C61AC08E6C95CB85AE801ACBDF2A438E5E0620C8264C96D5AB1A9BE6D4745A0	native/frame/glow_bank_test.cpp	UTF-16 Japanese/ASCII name strings as char16_t codes (text data)
+5386535FEA47BAB857306E63EF5256CA03BF895A29D529C6C3B96CEF50AA0976	native/frame/glow_bank_test.cpp	UTF-16 Japanese/ASCII name strings as char16_t codes (text data)
+5ED2EBEDE9D79DABA67B27354F9A8FF46ABD6DD4F9659AEBF45BADD2EF354E9D	native/world/light_producers.cpp	struct field values/offsets our code writes (data)
+8F1264CD82AD9EF5E35487B945D98A3C327A51DD038B0604F73C497EE707CB38	native/world/light_producers.cpp	struct field values/offsets our code writes (data)
+151ED479147B37C8ED7D25783D8E9C9FE4D37360B4D20CD1377B0F22A2C5B07C	native/frame/ffx_display_sites.h	RVA/offset/size list (addresses, data not code)
+414A6D9390EAC32A86219653B202FC7BF8E8160E818A16FC4634CEE94A932A1C	native/renderer/glow_math.h	float bit images of tap offsets (data)
+C0DD9444E9667AC24A374FD19F9FBF3464BE1E93880285A1C4D4E25F54BCF977	native/renderer/glow_math.h	float bit images of tap offsets (data)
+D7A55E9573E922AFB97FC5F595EABC03A88E9469731386D7A9AC3A20B4CA49AC	investigations/I-0067-static-menus-subsystems-map/SCALEFORM-FILTERS-NATIVE.md	address/RVA lists, hashes, counts or doc prose numbers (data)
+E567833435B08D94E28BFCEE37DADFB4D791F0772B1638731035DEE8DA9F62B4	investigations/I-0067-static-menus-subsystems-map/SCALEFORM-FILTERS-NATIVE.md	address/RVA lists, hashes, counts or doc prose numbers (data)
+ECC277BC9FA115B73F4A60C9D125644B1C47C784D838372DFA21E65B433EE6BE	investigations/I-0144-physical-light-sources/study/CENSUS-BTPB-PROBES.md	address/RVA lists, hashes, counts or doc prose numbers (data)
+13482EA21D14BFFDDB71DC3131ED7A10174A41988476BD3177D078213F97655B	investigations/I-0144-physical-light-sources/study/CENSUS-DS3-LIGHT-FOG.md	address/RVA lists, hashes, counts or doc prose numbers (data)
+8C8448E32B96306F0AAF0E76972669B3CBC3A3777079A8C95B10664A9C5D43C7	native/content/sampler_bank.h	sampler description values the game holds as data
+19AC219EBA28E28184D6DD0DDCF14C5AEA47CDC2B8C0DC5BA6422035F1D085E0	native/content/sampler_bank.h	sampler description values the game holds as data
+42FCD6FCFB93B4C23677AD45041273E92248E0B111415D7C7BEAA8F0F2701822	native/content/sampler_bank.h	sampler description values the game holds as data
+3BC2B2EC1BE27D8EEA261D7D5FE236C860018FFAA108E069D8C2F8CAA5D0FE59	native/content/sampler_bank.h	sampler description values the game holds as data
+90DB2BEE9522BE4A504ABEF7F83A180A3B06F31BD0C7C0ADFBD8A0BB43A161E5	native/content/sampler_bank.h	sampler description values the game holds as data
+35DE5EAF89FDD0CB1F8C7898ECA5C2E8F7145116CEDA9BE42105820A07ED236B	native/frame/effect_system.cpp	struct field values/offsets our code writes (data)
+ED3A53053FFA671E5B56FDBA2FCD0EF60D21D0E0B880FA154C78CEC8B2DEEDB6	native/frame/effect_system.cpp	struct field values/offsets our code writes (data)
+2F2BC76F567BD808D65C4A03724A171DE2E795D2F1F345A2B777F4AC1AEFBFA5	native/frame/game_bootstrap/20_startup_phases.inc	RVA/offset/size list (addresses, data not code)
+B84891B0E82A85B6944C049A6F24B4B8E9B60196396096C05A9DFEE4C79BA6B1	native/frame/game_bootstrap/20_startup_phases.inc	RVA/offset/size list (addresses, data not code)
+CD852407994EFF1B67F395799B71E462B289179B6C68CDBC950D3F85E4A315DA	native/frame/game_bootstrap/20_startup_phases.inc	RVA/offset/size list (addresses, data not code)
+155BCF9E581D9E22C163F6D9BBA7A9F38DB471560D7E0E8408450102FEF6F08E	native/frame/game_model_preparation_test.cpp	float bit-pattern constants (data)
+ACF6E6E61DB4FE772F85ECB631CDD9227CC7179F783B8E5EC93FBD2DBE0D23B9	native/frame/game_model_preparation_test.cpp	float bit-pattern constants (data)
+6539535E7099D86832A3889A22D0CD424793CE92F65DDE98F364EB52FCC12DE8	native/frame/model_pose_test.cpp	test matrices (small numbers)
+88AAD5E9D3C462604FB6F6682661BA604B7D5EA27F574A1CC8CF9E62E4755558	native/frame/rt_scene_test.cpp	test matrices (small numbers)
+9F67AE1062F63A980762AD2E2FC71DFF47A4DB1DAB3F751C42455B891669E969	native/frame/tess_constants_test.cpp	float bit-pattern constants (data)
+256624FF0C59B0818EF1FA6290981A4156FDCD741A49215BD166423785CE8698	native/renderer/backend.cpp	our own GUID
+2F8E2B53C59DEC190699AF2FDA56753F459F950D77AA15141E5076CDE959191E	native/renderer/backend.cpp	our own GUID
+3FB17F76ED9A9FEFEF6C098CDE549A83F1529A27D4EC09F4A093CF10AA61163F	native/content/sampler_bank.h	sampler description values the game holds as data
+C496C6F34FD419D4C75F9521A6994183A96A0A0CAFF14A5885872126185ADD82	investigations/I-0144-physical-light-sources/suite-12/bc6h.py	public BC6H/BC7 (bcdec) lookup table
+0DA8958EA94959421D1E0C06247925456B654B84DA4CA3DD69383211E9997A31	investigations/I-0066-independent-native-startup/I0066FfxDisplaySites.java	address/RVA lists, hashes, counts or doc prose numbers (data)
+2FA9A4E46F6508937CCB5EB47F15790234B1162C71318316A802BEB001FAA2A0	investigations/I-0066-independent-native-startup/I0066FfxDisplaySites.java	address/RVA lists, hashes, counts or doc prose numbers (data)
+512C52524B13B429F8300ACAFB40557991B7C169FDE3EC5DA9C709C7848F034A	investigations/I-0066-independent-native-startup/I0066FfxDisplaySites.java	address/RVA lists, hashes, counts or doc prose numbers (data)
+652C73862062F6742E86673F5934DA5BCF103C4E721B5ED4D781FAF886191EF9	investigations/I-0066-independent-native-startup/I0066FfxDisplaySites.java	address/RVA lists, hashes, counts or doc prose numbers (data)
+75AF271E78EF201DB5AB34782F02B034214A2FFF807F26CE54879BE7A986763D	investigations/I-0066-independent-native-startup/I0066FfxDisplaySites.java	address/RVA lists, hashes, counts or doc prose numbers (data)
+FA646B3B9904EA145F8B85F2104A6714B40071E367594644989007A75A7E67A9	investigations/I-0066-independent-native-startup/I0066FfxDisplaySites.java	address/RVA lists, hashes, counts or doc prose numbers (data)
+0914DBA607A72AC0F68E9BCC483583B916636120B5127202A4531AD46F499886	investigations/I-0066-independent-native-startup/I0066FfxDisplaySites.java	address/RVA lists, hashes, counts or doc prose numbers (data)
+9EF3134FCB5E7C324E8FB180F4ADED3B0A858AAE552C8050D3E10BE6E3FEF200	investigations/I-0066-independent-native-startup/I0066FfxDisplaySites.java	address/RVA lists, hashes, counts or doc prose numbers (data)
+B79C6165C6AAD9FFA3AAF40B5614913D61B3EACAFFD38DA9AD39CD203F069B2F	investigations/I-0066-independent-native-startup/I0066FfxDisplaySites.java	address/RVA lists, hashes, counts or doc prose numbers (data)
+D2D533188870FAE0D1AEF24FEF6F9DC1FC30788B2A73833325A28D6A63AFB18A	investigations/I-0066-independent-native-startup/I0066FfxDisplaySites.java	address/RVA lists, hashes, counts or doc prose numbers (data)
+8BC00D5D1B37FD90191BF554C9DFBCEC1298E99A041EF1ADAFA7BC05B80F0C90	investigations/I-0066-independent-native-startup/MTD-FLAG-BITS-INVENTORY-SHEET.md	address/RVA lists, hashes, counts or doc prose numbers (data)
+F4609FF4ED875520DFEC875233064A2EEDD111078648B9891408D94C35D43890	investigations/I-0066-independent-native-startup/MTD-FLAG-BITS-INVENTORY-SHEET.md	address/RVA lists, hashes, counts or doc prose numbers (data)
+82A845D0F200F46A5DDFFAF9D90B50321224651F52B8D8A72C49EC9A10C99E47	investigations/I-0099-exit-heap-fault/RESULT.md	address/RVA lists, hashes, counts or doc prose numbers (data)
+9387A10ACD0CED6606D8A9CBE683E76E93D40EC812F175447613BC8A8FA30100	investigations/I-0099-exit-heap-fault/RESULT.md	address/RVA lists, hashes, counts or doc prose numbers (data)
+A1535B281418A6F4358031BFCC132E3147A5F1EAC1105FA04326F973E3CA9C3C	investigations/I-0099-exit-heap-fault/STUDY.md	address/RVA lists, hashes, counts or doc prose numbers (data)
+2359BE697B7B75D0A6298D61899ACB4ACC0ACB1117F4C5351CDB8F6DE3A87258	investigations/I-0132-rt-optimisation-zones/ER-TAA-STUDY.md	address/RVA lists, hashes, counts or doc prose numbers (data)
+AE2326A7BF9D6287A408195BDDB7ECC3B1D233D303833E74F649822FB41495A5	investigations/I-0132-rt-optimisation-zones/ER-TAA-STUDY.md	address/RVA lists, hashes, counts or doc prose numbers (data)
+58937735F0C115FCDD4799264308FDA8E94DA4248D1568023A8BDC44469E2312	investigations/I-0144-physical-light-sources/study/DS3-FOG-AND-LIGHT-CREATORS.md	address/RVA lists, hashes, counts or doc prose numbers (data)
+9C3374278FD301FA8EA64FD4EE059C3580D6CA3D3066D1D654B55872F9F38B12	investigations/I-0144-physical-light-sources/study/DS3-FOG-AND-LIGHT-CREATORS.md	address/RVA lists, hashes, counts or doc prose numbers (data)
+6F1273F133FC31618E7503C43B684F6024B30AD19AACBB7D700CAE2EE6DC1EDE	investigations/I-0144-physical-light-sources/study/DS3-FOG-AND-LIGHT-CREATORS.md	address/RVA lists, hashes, counts or doc prose numbers (data)
+C984E7DB7C77D96298433A1C4D62E109125A1C5902FC3C513B5DB455285BEBD9	investigations/I-0144-physical-light-sources/study/DS3-FOG-AND-LIGHT-CREATORS.md	address/RVA lists, hashes, counts or doc prose numbers (data)
+E2CEF5B3C9707075271B8D9960303350A2480B11D0DD1C36BE6AA6145818DE83	investigations/I-0144-physical-light-sources/study/DS3-FOG-AND-LIGHT-CREATORS.md	address/RVA lists, hashes, counts or doc prose numbers (data)
+998F706C4C5300BA4274A17C949C38D9A05EA3D2C48D5F2B6084BE4EB2B31540	investigations/I-0144-physical-light-sources/suite-12/bc6h.py	public BC6H/BC7 (bcdec) lookup table
+D594E45340BAD2795834527986F053761615B0FAB5D013D4E4C830CB193D7EBD	investigations/I-0144-physical-light-sources/suite-12/bc6h.py	public BC6H/BC7 (bcdec) lookup table
+E36524B8F9C6D653C264E38EB9D0468FFF78EF2FA8CF4454380C9F0C53389646	investigations/I-0144-physical-light-sources/suite-12/bc6h.py	public BC6H/BC7 (bcdec) lookup table
+1F08EA8BEA27B948DE49A6240484317973D9E4BCB8C8D4F1D9258350324A07D4	native/frame/effect_system.cpp	RVA/offset/size list (addresses, data not code)
+8621AC50E65A2D8FDA2E5F368A69C0A0E3F19F42129F00F25F336FBD4BBAB070	native/frame/effect_system.cpp	RVA/offset/size list (addresses, data not code)
+7D0202B3D5060860B332B41BDC05062AD6FEE089CB4FE5D35AB763845C0EFB87	native/frame/effect_system.cpp	struct field values/offsets our code writes (data)
+E3BE0B398280AD6A0237B83440FE14F6455833C2C23B18207E1C3CDC446B438A	native/frame/effect_system.cpp	struct field values/offsets our code writes (data)
+50FC08C30D085693A3DBE330CF90EF5C1A8A62B58CBA1236E1B1D3B2B522E4BF	native/frame/game_bootstrap/20_startup_phases.inc	RVA/offset/size list (addresses, data not code)
+5D98EC689FA6C7A0F5DB1B813FCD58E52EBDE0F21A07237DE10E9B530682F489	native/frame/game_bootstrap/20_startup_phases.inc	RVA/offset/size list (addresses, data not code)
+72ACEAD52AB3A6D78A5E1165E721FB85F5A991C9B1344A88834A40F17B6D1276	native/frame/game_bootstrap/20_startup_phases.inc	RVA/offset/size list (addresses, data not code)
+AD77C135CDE8F3930158E00877778EEEB0D4A23553C86DD87E8F7C7002E99ECE	native/frame/game_bootstrap/20_startup_phases.inc	RVA/offset/size list (addresses, data not code)
+BF6FD3C94C2F0A1513677805EFF1002D047D49885052D7663BAF503775DBF695	native/frame/game_bootstrap/20_startup_phases.inc	RVA/offset/size list (addresses, data not code)
+FDE18AA212B08741EC5E7C4A330D429D807D581F51A49147BC91B8FEFC439419	native/frame/game_bootstrap/20_startup_phases.inc	RVA/offset/size list (addresses, data not code)
+4B19FE00CD5C5A1309510E306E53A4C96081C5D85B189F28CDBB10656BA3AE1B	native/frame/game_bootstrap/20_startup_phases.inc	RVA/offset/size list (addresses, data not code)
+A27CB38AFF0DAC6FC620006C0429090FF730E07AEAB2048EE0508B2B70563BD8	native/frame/game_bootstrap/20_startup_phases.inc	RVA/offset/size list (addresses, data not code)
+D124B3BBBC0573BF400A91EABEFAFC5F9455A505CD4B566557C6F0AEDF268FFD	native/frame/game_bootstrap/20_startup_phases.inc	RVA/offset/size list (addresses, data not code)
+E87C085020C0758820B608006083109D9AD0DFE4C9F6236EC635345C502403EA	native/frame/game_bootstrap/20_startup_phases.inc	RVA/offset/size list (addresses, data not code)
+31DBC24B5D672478C049E9B6D780737049B776E688AAB6EC7E4919D47AE5E419	native/frame/game_bootstrap/20_startup_phases.inc	RVA/offset/size list (addresses, data not code)
+E7C69CE21983C5BA9E746C4102524BB20D9ECFDFF5069524FEF903F581AB374D	native/frame/game_bootstrap/20_startup_phases.inc	RVA/offset/size list (addresses, data not code)
+90B82605F32A28B87DEC617955AC30A088F2723EE1ABA61F75E091DCA9D67CE7	native/frame/game_bootstrap/20_startup_phases.inc	RVA/offset/size list (addresses, data not code)
+A558FF971F1D3BF0F3A8582495E938A3A5DE7686738A775EBC49BDC5BF906620	native/frame/game_bootstrap/20_startup_phases.inc	RVA/offset/size list (addresses, data not code)
+BC7885355B128BD7BB54DE4581076CF2483E7552D6F4E1D3343E7F311B9FCEF3	native/frame/game_bootstrap/20_startup_phases.inc	RVA/offset/size list (addresses, data not code)
+CE20E5A44C1A44A6AC54DC66E480D6FA5B4510CF432CD6C69D3A2CC5FB2387C5	native/frame/game_bootstrap/20_startup_phases.inc	RVA/offset/size list (addresses, data not code)
+0FCFC4E121E4754F35413F9C2FC27C66C957185871123ECDC29E72186363BAAC	native/frame/game_bootstrap/20_startup_phases.inc	RVA/offset/size list (addresses, data not code)
+47D0205BB5E0FDC5DA0A36703529D64C32F3A50215CBFD622E0DFC25EFF3B8C6	native/frame/game_bootstrap/20_startup_phases.inc	RVA/offset/size list (addresses, data not code)
+5C805BA03E3BBF7B60EE704D53E5A4987E71EEDC38A87509B063E59DE669B783	native/frame/game_bootstrap/20_startup_phases.inc	RVA/offset/size list (addresses, data not code)
+720F85C1D5847ED1DCF3A42CD0E53AA1708E710D8F16C74BAC93F2C64D2A3F52	native/frame/game_bootstrap/20_startup_phases.inc	RVA/offset/size list (addresses, data not code)
+756C81E81807E6830D33983254A6D5A50E20C1488862B137DDB8472CF94C24B3	native/frame/game_bootstrap/20_startup_phases.inc	RVA/offset/size list (addresses, data not code)
+C821E73188D846320FA3379DC243C9E8597F1495F16E125BAC47E79D26D36FDA	native/frame/game_bootstrap/20_startup_phases.inc	RVA/offset/size list (addresses, data not code)
+AAC541EC30C669D184059355D4876FE4354A150655935DEE501D6A2FF6B7F60B	native/frame/game_bootstrap/20_startup_phases.inc	RVA/offset/size list (addresses, data not code)
+D13508A2EDDFFBA7617F1696FF84FAD54A6D229CA581EF14F715FE211333D79A	native/frame/game_bootstrap/20_startup_phases.inc	RVA/offset/size list (addresses, data not code)
+E56F6F6A9E9676A57234F934FD16109A09AC1DD5888DEADDF2919A5728F3C642	native/frame/game_bootstrap/20_startup_phases.inc	RVA/offset/size list (addresses, data not code)
+ED6D3799F6EAFED15501C2CC25FA084E494A81011388DAFFB49FD0B6FBFAAA01	native/frame/game_bootstrap/20_startup_phases.inc	RVA/offset/size list (addresses, data not code)
+381861E779CE887F4B7D2DC5FADA367F38036AC04926F6CD017904B49C0C076A	native/frame/game_model_preparation_test.cpp	float bit-pattern constants (data)
+D35D3A4CECFDFB78AEF52AC0393A9446E21539387F7BB100E74BDB4BA8963EAF	native/frame/game_model_preparation_test.cpp	float bit-pattern constants (data)
+953CC12C065F5AFF2958775DF90C11B53787C420E32DE8212AA40D47D53C3745	native/world/producers.cpp	float constants / comment addresses
+21CF26184BAFA4C2A0A4A1E1970A1AFD6691D5FFCE0B7FF79E2284B79D15B303	native/world/producers.h	float constants / comment addresses
+3CC2D318AF3F49EBFD1CD59B8FF44EA2C43A63618FFB505FA616A9C462D56BE9	native/world/producers.h	float constants / comment addresses
+B580A909546F0145BC9CFB2D8AE972851B0FBF19C1B30B83FF8DCDF29966C49C	native/world/yebis_glare.h	small-number offsets list
+5A62CF418F2720BD69249DFADC5D1A184A5CDCD7CFB184C80181BD6AAEC1D06D	native/world/light_producers.cpp	RVA/offset/size list (addresses, data not code)
+C5A272E7339C090812D77C15009C6A7AF85D5A3A790AD637569C2F1D2D82EC24	native/frame/effect_system.cpp	RVA/offset/size list (addresses, data not code)
+EF1F23846BA27E032776FBFEDD90027A2C96CFAFB2F68A32C45C8CC999BCDB9E	native/frame/effect_system.cpp	RVA/offset/size list (addresses, data not code)
+3CBE55CC2FDCB88656CDE59119504D659C25DA4FCEEC3E042B67571C44087D60	native/frame/glow_bank_test.cpp	UTF-16 Japanese/ASCII name strings as char16_t codes (text data)
+C1CC2F2879E4BE94AFE0C6D351F8BDCF489519A6947795F5000FD4D1D8EA1A27	native/frame/glow_bank_test.cpp	UTF-16 Japanese/ASCII name strings as char16_t codes (text data)
+CD2EC4A669E043776CFD38E6B04A38CDA8605EDF772A9E263B2D69072856D151	native/frame/options_film_test.cpp	expected Scaleform movie-tag bytes our own test output compares to (data format)
+020F78A9FC3F78AA6BB40960289CA373AF53A96A2905A21BB1548E76A8515165	native/frame/game_ui_session.cpp	RVA/offset/size list (addresses, data not code)
+0D70CEF6C6C70858E4DD048025A6541BEE3E99999EFF2132E4DB4ABA1F77E4BF	native/frame/game_ui_session.cpp	RVA/offset/size list (addresses, data not code)
+0915CF06662F7F078A210783A2AFAA7C1705E4726A113A4DD54AABD268DEBB88	native/frame/options_film_test.cpp	expected Scaleform movie-tag bytes our own test output compares to (data format)
+2266935A54DE4BB043FEEB286678A59F4FFE992F01097ABAB1EEE6468928B49F	native/frame/Build-GameBootstrap.ps1	RVA/offset/size list (addresses, data not code)
+7AC7C1E6E3395EF124DAD91674F550E0883F5A84A204559AFD5EA1F82E768EC2	native/frame/Build-GameBootstrap.ps1	RVA/offset/size list (addresses, data not code)
+103A7FD14CED8BE8DD023C2E5B9B7106F40BBC003DAC3CD4CC3F0ACB87B402F4	native/frame/glow_bank_test.cpp	UTF-16 Japanese/ASCII name strings as char16_t codes (text data)
+ABB27657488F9DA9CE9AC3742C4616D51B4459F9166580CC7230BD419B4930DA	native/frame/glow_bank_test.cpp	UTF-16 Japanese/ASCII name strings as char16_t codes (text data)
+15EB415E95770F82685EA691BB92DB7A9AA8D0CE35137307B6C79EB3928277E6	investigations/I-0099-exit-heap-fault/FIX-PLAN.md	address/RVA lists, hashes, counts or doc prose numbers (data)
+16710F0AB8A4D1EE1CF5AB9521E35D0324080EEC1F96EEEC69DEA24F4438E614	investigations/I-0099-exit-heap-fault/FIX-PLAN.md	address/RVA lists, hashes, counts or doc prose numbers (data)
+34A886F903D2FED7949A24B47200705108579EF5529A3B3EAA6BC285B62C0C12	investigations/I-0066-independent-native-startup/I0066GxReach.java	address/RVA lists, hashes, counts or doc prose numbers (data)
+F738C9398F0964E44391BC52A4FF4F60B9D75FF40A02B38E357939A99973C227	investigations/I-0066-independent-native-startup/I0066GxReach.java	address/RVA lists, hashes, counts or doc prose numbers (data)
+111775C23B880B9D1A51C3C2FE3609D8BC1CF415A0A07F13FCAE8488BE8516FC	investigations/I-0099-exit-heap-fault/FIX-PLAN.md	address/RVA lists, hashes, counts or doc prose numbers (data)
+72E6B34462CE7A28CDBB5F93C4CB330F4CF8B55D73D752D1D5B1DFC19B94B551	investigations/I-0099-exit-heap-fault/FIX-PLAN.md	address/RVA lists, hashes, counts or doc prose numbers (data)
+394097EADE9DF6CAADC08F8469383423D72FC54A20F1A84F2C45A6665967D38A	native/content/model_common_textures.cpp	system texture colour constants (data)
+AECC35B877B79151B6458FF4BC8EC7379D3B2ECD6CB9FE81E8B97CC86BA30FF8	native/content/model_common_textures.cpp	system texture colour constants (data)
+1813970B22EE899C767A03375FC05110307EF8FC9089998B4CD421764D285FA3	investigations/I-0099-exit-heap-fault/FIX-PLAN.md	address/RVA lists, hashes, counts or doc prose numbers (data)
+F795846F8166991960D239F3DA691F1E9D2668CFF009BD43EEE7D163F6956252	investigations/I-0099-exit-heap-fault/FIX-PLAN.md	address/RVA lists, hashes, counts or doc prose numbers (data)
+291652DC9644484ACC4AFA9AB2CD355EB3A87893E20C692B55F78CAED4CDBF6B	investigations/I-0066-independent-native-startup/Read-ProgramRecipeData.ps1	address/RVA lists, hashes, counts or doc prose numbers (data)
+B975CCEFFD60A937B0A8F60260CDA71F7B4E4F7787176DCD75CCF60A407D38B3	investigations/I-0066-independent-native-startup/Read-ProgramRecipeData.ps1	address/RVA lists, hashes, counts or doc prose numbers (data)
+A7B9DC69E0D0458984E3421FABF21EA639C7FBE41805BD03B468A712FB900AFD	investigations/I-0066-independent-native-startup/WAVE1-LAST-EFFECTS.md	address/RVA lists, hashes, counts or doc prose numbers (data)
+F1707EA0D4B9280F527D086001DEA469E4A98D8640E2932FF446D3BCFF47EC84	investigations/I-0067-static-menus-subsystems-map/QUALITY-OBJECT-NATIVE.md	address/RVA lists, hashes, counts or doc prose numbers (data)
+4632164E6323C07DAAA89840A231096F208020FC8BBF7D713BE447372CD202B8	investigations/I-0067-static-menus-subsystems-map/QUALITY-OBJECT-NATIVE.md	address/RVA lists, hashes, counts or doc prose numbers (data)
+22EE1E7CE22210D03FC401A44EB13992AE7DE6B3FB4E7DF7A5E0899B0FA91E52	investigations/I-0113-open-gaps/STUDY-YEBIS-REFUSALS.md	address/RVA lists, hashes, counts or doc prose numbers (data)
+2C8727074379BC951966BA8231249C58F290046344AA549B9147729B9A499F0F	investigations/I-0132-rt-optimisation-zones/study-r12-tools/bcdec.py	public BC6H/BC7 (bcdec) lookup table
+B6E67A58ED35D838CB7447BBE65BCE3293A0F279CF6C5FAA90DFFBA0AE520AF0	investigations/I-0138-modern-post-chain/RESULT.md	address/RVA lists, hashes, counts or doc prose numbers (data)
+81B8177EABEC61D1E74CA9047150ACFCBCB46EC47128547099B13F97312ACAB2	native/frame/game_bootstrap/03_engine_cpu_owners.inc	struct field values/offsets our code writes (data)
+EA96F1AFBF93068FC405116B5FD3541544C7F28DBD0C3AA545799C0C1FE27A25	native/frame/game_bootstrap/21_effects.inc	struct field values/offsets our code writes (data)
+1E54C106875B1598A12B3F368C84488CC8245E9A5E95AEFC6E7E731DB71F82E4	native/frame/game_ui_image_owner.cpp	RVA/offset/size list (addresses, data not code)
+1F76AF0D4FFDC437E0FBAE37C0DA654A74A68F7165DBA773B23893140F1EB30E	native/frame/game_ui_image_owner.cpp	RVA/offset/size list (addresses, data not code)
+5FF76EAE2940F493EC5A5ECCE0194D69FB83A1A54BD2A269F7D19C4BF8661E03	native/frame/game_ui_image_owner.cpp	RVA/offset/size list (addresses, data not code)
+801C0F96D6D9BFC8DE9F1B3C172417B1727827B96F8F488DB0A94587A60DDB2C	native/frame/game_ui_image_owner.cpp	RVA/offset/size list (addresses, data not code)
+B68C8E48C2C0232E21D8287570009A95F4B69C5CE2B6A0543C7A15065B75AB82	native/frame/game_ui_image_owner.cpp	RVA/offset/size list (addresses, data not code)
+C5474C58B882DDC7A04A6524F2AFEBD778E490C2F610EB4F9DEC9B55A7E2B587	native/frame/game_ui_image_owner.cpp	RVA/offset/size list (addresses, data not code)
+61BA868263958300C984FF02EB3BDB1AB23275C092F08D3B454D03E68FA39C22	native/frame/game_ui_session.cpp	RVA/offset/size list (addresses, data not code)
+889FE866C1C676F66D57ECC17C4B9A28D46695833D7EB711A9A82FB4B4CD036A	native/frame/game_ui_session.cpp	RVA/offset/size list (addresses, data not code)
+D41BF3212557FA6AD18BB3467F7A42C6D3E31FF94FDFCE67C7343F3E8DD79D9E	native/frame/game_ui_session.cpp	RVA/offset/size list (addresses, data not code)
+E7D063C6A81D6FE83E24BDFA7F67F4988276587A01823F6B3EFC2058C1C17A0F	native/frame/game_ui_session.cpp	RVA/offset/size list (addresses, data not code)
+69EDC638199AEC54B191332FA069963E338FC1426CC855F130F2B735C829D851	native/frame/game_ui_session.cpp	RVA/offset/size list (addresses, data not code)
+88222D25CDBAC5CFEF90E78EA4734CD572F844EAABC14B170E67412340AAAE6B	native/frame/game_ui_session.cpp	RVA/offset/size list (addresses, data not code)
+9223248DAB3F7D006D26F1693E479B85B0C630EE56C26FCCF1D22C5537264490	native/frame/game_ui_session.cpp	RVA/offset/size list (addresses, data not code)
+AA5BFFF908991E17A8FD4D96B2CB2CF798E808D8712E069F2C1BE8E0653526F8	native/frame/game_ui_session.cpp	RVA/offset/size list (addresses, data not code)
+053A019257D44AF4B343A5A927077AC1DCD87772E1488B1D7FBD969BEBBF8EFD	native/frame/game_ui_session.cpp	RVA/offset/size list (addresses, data not code)
+849128B5E08AD58A6D3B66DC464492B24A4A44A1C33ED8CDA7428BF40CE3F081	native/frame/game_ui_session.cpp	RVA/offset/size list (addresses, data not code)
+956CDDB3ED9EFBB75A5C6FDD0B76C9A8BA3BEC07E0E01180841F0B4D09A05D93	native/frame/game_ui_session.cpp	RVA/offset/size list (addresses, data not code)
+E910AAB2B28D592B702FFE4E91401713799C3B831A43AEB97C6F002A8AD6FC06	native/frame/game_ui_session.cpp	RVA/offset/size list (addresses, data not code)
+FC10BDA18B47AEC31AF041815680729F8DFA5CDB53AE3F3D820009918E230039	native/frame/game_ui_session.cpp	RVA/offset/size list (addresses, data not code)
+446428CBE8613153760ADAD8EB0DDF87BC31F290EEAE56F6E6684BA9E17358D9	native/frame/tess_constants_test.cpp	float bit-pattern constants (data)
+E8C15DADB9BD3E171098923F17312C41C126B76A723D53BD499183BC23EED6B8	native/world/light_families.h	UTF-16 Japanese/ASCII name strings as char16_t codes (text data)
+C18BA27D1DAFCA3EEA15688033B4F5FD5ACEF24D430F2A9A873A8A45C4495569	native/world/light_producers.cpp	struct field values/offsets our code writes (data)
+5DD834A051891E6B93596B96D5453609F01F94B9197F16B8A38317FDBF902459	native/world/light_producers.cpp	struct field values/offsets our code writes (data)
+0B07E8D123536A80736CBB6EEA4B97C34CF3754C9174B5DDABDC72FA9056787B	investigations/I-0066-independent-native-startup/Read-MaterialPolicyData.ps1	address/RVA lists, hashes, counts or doc prose numbers (data)
+60F072785946321EA5B4633F33B90BC2FD2312517C12C8B88464C4CEDF6F6A7C	investigations/I-0066-independent-native-startup/Read-MaterialPolicyData.ps1	address/RVA lists, hashes, counts or doc prose numbers (data)
+F63F2D49CC30FC5646A25C00845B48D848A5DA3CDDC37A0FFAA9107A86442E3A	investigations/I-0068-static-yebis-ffx-lights-spec/Get-FfxInputLayouts.ps1	address/RVA lists, hashes, counts or doc prose numbers (data)
+3EE2CA8AB90F428EB98343A403175E19BBD5DAD8CEFB78CAA05AF711DBFBCFDA	investigations/I-0068-static-yebis-ffx-lights-spec/NPC-W347-NATIVE.md	address/RVA lists, hashes, counts or doc prose numbers (data)
+AFD0734AAA5FE5D684876404918AF2EDB0637C4F63986FFBC85DFD7F10F9618F	native/frame/ffx_observe.cpp	bytes of our own thunk stub, emitted by our code (not the game's)
+EF7F9A8EF6F8CBC122D3D4DD19699B83630032931E1C280435CEA1493346A1F0	native/frame/ffx_observe.cpp	bytes of our own thunk stub, emitted by our code (not the game's)
+3D945A8AD6B27C14F7555EA6E5DDB6F9D4B803FEB587535EAF3948ADA771497C	native/frame/ffx_observe.cpp	bytes of our own thunk stub, emitted by our code (not the game's)
+782CC16DA204D57212FDB86850A4860A80F3B6EE32FC6A739AEADC145E0E1796	native/frame/ffx_observe.cpp	bytes of our own thunk stub, emitted by our code (not the game's)
+5A0EFE0B13F9E65F2FA5EAFF509F46CAFA11BFBDC55FEF3084ED36CC6B506BD0	investigations/I-0066-independent-native-startup/Read-MaterialPolicyData.ps1	address/RVA lists, hashes, counts or doc prose numbers (data)
+F434B803B0DFBDD6C7AA98F128434C6BED651F7E7AE2A226B6EA9E7C80DBBC36	investigations/I-0066-independent-native-startup/Read-MaterialPolicyData.ps1	address/RVA lists, hashes, counts or doc prose numbers (data)
+578CCA3694DFC169140350E1B40CFF356E65CA5577AB4083B0113CAF2A494F8C	timing/investigations/I-0013-terrain-collision-high-framerate-rca/I0013InspectMinidump.cpp	the bounds of a user-space pointer (0x100000000 and 0x7FFFFFFFFFFF as 64-bit constants), our minidump reader's test
+A16C5AC21F339D658A043839559B8C7F1E2F7BFA9ED0D0B5B1242EB08092A38A	timing/investigations/I-0013-terrain-collision-high-framerate-rca/I0013InspectMinidump.cpp	the bounds of a user-space pointer (0x100000000 and 0x7FFFFFFFFFFF as 64-bit constants), our minidump reader's test
+00B93409CF87E2FEF119F4AC43ABEDDEBC3E4834	native/frame/assets/rekindled-precompile-bg.png	Thomas's own picture for the precompile page (his second, made with ChatGPT and upscaled with Real-ESRGAN, not the game's), its Git id pinned in Export-LightCopy.ps1 (I-0151)

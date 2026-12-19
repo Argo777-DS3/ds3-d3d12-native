@@ -1,0 +1,193 @@
+# scripts/export-suspects-allowed.txt: the suspect lines of the light copy (Export-LightCopy.ps1 -Public, D-0367) read once by
+# hand and found ours or a landmark in words. One per line: the SHA-256 of the line as written in the copy, trimmed; the file
+# where it was read; the reason (required). A line changed or new is suspect again until read. List them with -Suspects <tsv>.
+8EBECEE697D6EEEF4A9B6C79A4DC94010F19481793BC94D5BC3D7B057D845572	.project/TOOLS.md	a false positive: the plan's step names, a hash
+BCE8BE0B045E230139A9B1E96B9F18281F8B08061D4704134F6383507E32A12B	.project/archive/2026-11-15/INVESTIGATIONS-README.md	a false positive: the plan's step names, a hash
+E2B91978E6E21F3F5AB1F10B3245A53132FA3DFC2879C96F890F186C861CBFD3	.project/archive/2026-11-15/INVESTIGATIONS-README.md	a false positive: the plan's step names, a hash
+F037E7A71401F91943B7FD9EB97C057DB99FC1B194EFB0CA20A50645879C1F7E	.project/archive/2026-11-15/INVESTIGATIONS-README.md	a false positive: the plan's step names, a hash
+87F6DA0F60DB467F250441B50CFC27D37E908A1571D2A1EB9424F8DB334A1E47	.project/archive/2026-11-15/INVESTIGATIONS-README.md	a false positive: the plan's step names, a hash
+3237A247DA2EF7825E330A1BA2A570ACFE53DFE909327ED9AE83C5EC1FE70885	.project/archive/2026-11-15/WORKFLOW.md	a false positive: the plan's step names, a hash
+D1435E0A13DAB8B9CED6864FB73CDC8C025EED7076939059E16D0F61127B7F4C	.project/archive/2026-12-04/investigations-README-rows.md	a false positive: the plan's step names, a hash
+729D6C4FFBC7A4A477E1F22460D7171F2BB6B430B77C4BA4549E9B77E517519E	.project/studies/open-source-handoff/DESIGN.md	the export's rules described, their examples invented
+B3793B912D54BA363E5081CB5B21EBAE36F67D0827E7AB5290DDA1F037444637	.project/studies/open-source-handoff/DESIGN.md	the export's rules described, their examples invented
+60CF76E08A62978D6939FB74D3B895B0D3389E4753F5DC05850C988021B5EC41	.project/studies/open-source-handoff/DESIGN.md	the export's rules described, their examples invented
+B34A2E5DB752E18E0E4DDF0A114F726BE01362ADA8F1055DF41F7F7B85D37F97	.project/studies/open-source-handoff/DESIGN.md	the export's rules described, their examples invented
+DF3D06A05C30D13ECB1BF22B00D592AB04CFDAAA8FD2C621B1D730D3CC9BF478	.project/studies/open-source-handoff/DESIGN.md	the export's rules described, their examples invented
+5F209370891A3039A24BA58837E84DB86D1DCE478A911A6E3E21B888291FE2DB	kit/symbols/ds3-1.15.2.names.tsv	a symbol's role: its calling convention in words
+214BF97EB84A91353717F81E5CB63862E4E950DCD98730FF64EA5F298F442CB7	kit/symbols/ds3-1.15.2.names.tsv	a symbol's role: its calling convention in words
+62292C70A459C1BEB346878C299FFC6A5875E8531574E0A11582F2882D499BAC	kit/symbols/ds3-1.15.2.names.tsv	a symbol's role: its calling convention in words
+4EA09389017C3EEDE012496B616B4D6BB12591B8998FC3D9606194F27CC8A30F	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+5BC6CEB090A127CF8D21F7A6D5B1AB787D93966E3B844887612111990D79B5A6	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+32811354708447607423DA06EB13E9BD2665DC95CEC4EEAD586A2C08A9922C03	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+076675B837C5839556E3B4AB20A971A762A85DCEE4FC8754261DD66CC58BA23E	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+2D7D4DA1E4BE87923ECAE6A9218F8F935054A94E38C6E47CEBE2F9701540A073	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+B1DA2AD2C946FF57E10B8642AC50BB0EACCFAE3622E9182955A4135BA70267C2	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+7722C0A418942884C5FD62513454FC52893F6686251059E7DA89E77A32AD2154	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+E63C0406F05C6980EAC06A1588E5A55790555E158D105E22A8ACE0AA9C7845D5	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+26FCE7C3B189A330C1B8F7E3AD905C478E2426EE9B1FB78DC4125AC6B8C69D35	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+31B240380A1AEF5D494E4FA5D17A281F06D392CC4E10651D2548B0B86F3DE890	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+F5A0038558D10BD2B56342E8ECA9159BA620BF812754177244AE51E62C721F75	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+CE8360BE39089151678B34A950D1C648A3820890897F4B499C107AE1101BA381	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+8526FEC4C0A54E6991552CEDD8459C4DBFE1F107A2A3F9CBDD44316CB69B2C48	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+96C85B81741EE8024B5A61C11F3CFB1ACBA1571E313C0AB4C34F93CA5EEE7329	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+CDF12E8A34B0C1ECFB676DC3C9C009678B9429B10113AB6738B767C094346BD4	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+5757EFBE7BF66E00B1ADD9CE6FFA0D8D4DD38C654427B01CAC07870DB11359D9	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+2C2465BB41967928C446F6D7B69D42F0B8DFA5B803B00483910514CE03DC9132	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+CB1CA960A9D999FAABA182EAA0A56C0B4EE8526B745B0A1CF478F1DCAAA0E79E	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+9508DBDD3116A569A16F078921C7E30B326599D216B2AAC2A7565758A97B4D64	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+A2C330729BA66DA13BE128F1D0AA75A68B8A8608E2FFDE699EB5A9A277647597	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+AD90E298607F64F4D8ECAB96B9217062B7E3DC9A8F959DDF1EFEF73B75CF26E2	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+E85F4715896AD0FDF9B6005ECD064F6DD226A1419914C50B60C7C6FFEEC02B90	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+209C158C415861DC8EA962E846403AF9C7B7CA6E1679755EC0D6FC11E0B2928D	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+6D198A91810B4D2B35004DD59A5E6FACC62F75E9042758EC56C2666E908CD2D4	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+3875C86E82655C8B22FFD0834A5C91EB1C97361AE0F92A5189BEAECCD09F44A5	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+DD327FD482BD8CD7551F44E992652C919DA8EADD598109D61A40BF57A3C8E67F	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+731FE361452648183F99C6A5A8FEF45A6F991F9F2C3845FB1FC60653CA9FBF7F	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+70832506E040DCEA5049E7DB4445E4D65D43BB9C60F227DF5290B465F6DE702B	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+27955C6C82EF49D0C7E0B05BA7F8FCFAACD320ECB88AEE9862FED086AFFC292F	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+582C1B36346AB208895A59B5FB9B169A797560B04FE7748829FA0A7977C18188	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+41B2CD6A334172A47AE58B7211D1FCD2F908D537234B7657EEE1D2D7D6EBCDCF	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+F555886E3B9FB3A8594267CFC6898E26FA398E06328952D2666FA162D391906F	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+DC94FB2DC217FB9043B4F205177D226E660E589D1EECB8EF292A023A8CD33468	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+6A513E213C90E76F6595A56690CA1E83E28A64CB3BAB5B498957818C03904010	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+63A299B676410D56BDB20ED8B062710B24237F4FED92005832C72E1E8961FDBB	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+CB15DF69603F4E8A82402D009FA640FAA06A19187F6CD7CAB91C795BDFBB4ED7	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+171D661D6DED2AB2A62401124CA840EEC72E6203116AF80E25BAF2ECD22367C6	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+B057AFB4A7A7BAE9D961ABB99B044EB7F8D98F474A4CA0042E01D23E88BE402E	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+32DFBA918C3E5F82A120C1B939154071FA2D572B6624A259079CE306D3267A16	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+5C148B096238F7C48AA530658DBF00BAE073B8A7325F4F21398689A03576A2DE	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+6911D06446B7884661FCAD352FC7BA1151B583B7FEE35B7A40FB9880075F6233	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+F90A5134D6985CB8E76595F4E5AE42762D149B55F727D53F18C319016C8D20B1	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+0FB149A244220677B9DCDD1052849B82B34FF6CAB929B24715743AF7333DFA66	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+513A5571E8CD9C747D5F27FAB2804BCADA45CEBD8B7DDCA4C2DF606C4B98218E	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+A36F304F4E222A3AA0A27E66F8B36BB2B1D1E3DC191DAA413E5ADC02080010F3	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+EFC798E40AE587CF39B1FF1D18B6FF275A6E9BC60C8ED5DD517FBA8CBEAE5C3C	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+A0EA3D13D37605CE002573E97E71BD34D63D972298DF7435C506DD21255EF294	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+4D98EBECB1F19CC296C6C4E8268B65876D6F7329224C5B9271C9AEA7D2E8FC64	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+BFD58AC30922A45009F9E2F4500F3834C6CC96B7EEA9C2E465EC43EB0619BC42	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+B61AB4C761AAEDD14DE3E261FC35168806DD70BB8AD91E9CBD75D62A45FC5378	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+88B6EC52CD4D3A7F1F17FDBE7601B31C90B427781A8C4D5EBF9536AC3743D4EB	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+C50D750E0917AFC452E872AECFE8DAC686AFDFB90D35DDB7C740C19DEAE136E0	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+804C36806EC8CAF17F789CC0190D1435B31FEFF3503DC954B8A7D659C6BB46E7	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+4960B5685F4A8F590BF89DDC7B9BFA52FC135DC430F72CCEF5219B85C15CF0A0	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+ECF607C6ECEFD570BDA70ED6662BCB1242D13A0F8C5AA5F5C58E70E0A0B67E12	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+36C65CE170377D6713DF415295648FDBAD4FF6FC1AFA0C84525D71A906D05957	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+1EE4E76CA63C1C08651C5B9A95F0222FA5E9C53B8B9E2DA7BE8D85DE3067431F	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+75E4314F69D98B42FB3832FA2E4A89EA4E9679CC28FEB16E01EC278F1F78C129	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+A262214EF7719F3FFC82110F8DBE74517055D865070852A24F07958DDC303395	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+DCB65ACDC076410C85772AC872E27F15E5A7C2006555F3C4FB6616ED9FE0F79C	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+590C0324894DD23B3D86B414BF7E11B721726523F980BFCA3EC96D2D195E2613	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+44B4E2459FF3418FFB59986021F2E9D541B326D2DB055B3D7CA7A98F36082461	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+3FF06A4853BEB1F9FE68E8897B0408226DD19FDD778F1115DEA506A6B296A3BC	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+6B2B7F03FB240D615F58FF015B276F3E18AB49F3187E09D7C3B8FDD8A7CA8C9D	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+7F1322F629F60EFAB46058EAA7729A9DB4451CA2D447BA0C20C421C4FA604D06	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+79A9997AB5313BC5A1C19346AC47FAD68E4DDA22BD76DD8B91C1BF05AD7CC1FF	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+CDED0F6BC2A5319EB29E2FBF5B0C3329FA8C8B31BD5B6B87846D92EC486088DB	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+6EAF3395F4F18978A32BDEF3071EA7D2E0873F27967061FE306D8EB78B74599A	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+E42838E0BEF6F9BE62C17DC4249844EF91496C8103EB8FBF39914C9134931A5B	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+30013F3A1BE8AE7DB979D67857EFD751B7518EC468F64AD9BFF48B525B59FDB8	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+40B56E215303550D31A56BAB29B9A02DE9D43C419C2C5BF032D7D568EA812E5E	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+342EC685D623CCE0783512D8BC9F8FA086D83782789F92A5FFAED2B2068C015E	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+98FA466E67AFF2EA2216833D09F751E72E848446C627EEA51B4DE5E8EAB1AB1C	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+D2EB6C1AB6CDFA731D758C72409F3C5E2F58DCEDE0EB08A829984D5EA91D6092	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+35A2933CDAD67BC44F8180C549DA47DF898C3CCC319182478B36C8C7674C4957	knowledge/LEDGER.md	a ledger claim: the data flow told in words, registers and offsets as landmarks; no listing
+16D76D502A647F0CAB0707237BA3D0A018FEC22004415A8629C1947B0D526859	knowledge/LEDGER.md	a ledger claim: the data flow told in words, registers and offsets as landmarks; no listing
+F3F5C25B85F9FA5ED17622A7C2F3A5F79DE9D534328F918BCFC2ADE980FD5FAB	knowledge/LEDGER.md	a ledger claim: the data flow told in words, registers and offsets as landmarks; no listing
+2408939E7547E7CB74255D24EE2A612DCF7FE59506A36B874A5A63677D4FE906	knowledge/LEDGER.md	a ledger claim: the data flow told in words, registers and offsets as landmarks; no listing
+AA3EC31F026D591400300F6E28B2B05D3647DF9830128D9A6448F8645EA6DE05	knowledge/LEDGER.md	a ledger claim: the data flow told in words, registers and offsets as landmarks; no listing
+FD045FEE140C320B8721A834A4D5E888C66A76D328215F9785629F5E1AD2FDF6	knowledge/LEDGER.md	a ledger claim: the data flow told in words, registers and offsets as landmarks; no listing
+9092CCEC24A60AD7543D60274267B7EFF6FD6038C2B11B1D51322E72F449A104	knowledge/LEDGER.md	a ledger claim: the data flow told in words, registers and offsets as landmarks; no listing
+5E6A685FED0B2B6A345B855FC13F3C5657EDEF7AC7820D7FC039899CC7466AEA	knowledge/LEDGER.md	a ledger claim: the data flow told in words, registers and offsets as landmarks; no listing
+14250D17640BFB28543902026F757B834E5EF206D7E39AAB99EA33AC669643F7	knowledge/LEDGER.md	a ledger claim: the data flow told in words, registers and offsets as landmarks; no listing
+4E66175214EF76AFB5F67FDA10DDD6BA4306F346D195A8AF7D0D338B025EF713	knowledge/LEDGER.md	a ledger claim: the data flow told in words, registers and offsets as landmarks; no listing
+8DFD8ABA20AF9A9DEB26B9BF603BDF4DC0363DF2A3A72234BE3F7410B46E22E0	knowledge/LEDGER.md	a ledger claim: the data flow told in words, registers and offsets as landmarks; no listing
+F66EB54EAC2E78A9DBB3103F752036526ECD3810C0C81A77A60D1BBB1FBACB8F	knowledge/LEDGER.md	a ledger claim: the data flow told in words, registers and offsets as landmarks; no listing
+509BB10D43D53B0522EA008C0EA2DF4465CA0F984CBA3C853106D75164EC4FA9	knowledge/LEDGER.md	a ledger claim: the data flow told in words, registers and offsets as landmarks; no listing
+3E8F3E4B900DF462749CBFE992F165FA8EADF750CABE8D28127B18FC6735C24E	knowledge/LEDGER.md	a ledger claim: the data flow told in words, registers and offsets as landmarks; no listing
+83AED76BC0037651AD9D751111F0DACA0328DE2358C24BB6D8A8CE9EE87CFDD2	knowledge/LEDGER.md	a ledger claim: the data flow told in words, registers and offsets as landmarks; no listing
+D8E9411A5285966643814363D27126F300695E71CCFA559521933C691C53E7A8	knowledge/LEDGER.md	a ledger claim: the data flow told in words, registers and offsets as landmarks; no listing
+F9020ACB3BB82DD4839842D19E9FD04947DF6F9B885197615975E8AE2B4188A2	knowledge/LEDGER.md	a ledger claim: the data flow told in words, registers and offsets as landmarks; no listing
+3D0EE6E41A8A07E45DDEC12529C42AC0A550FA7A029A3DCF9057DCAA748CE369	knowledge/LEDGER.md	a ledger claim: the data flow told in words, registers and offsets as landmarks; no listing
+C7EBB447DB585EB1C85C9B390E17642F8229B0FC0E127FF938E045E4D9CDC79E	knowledge/LEDGER.md	a ledger claim: the data flow told in words, registers and offsets as landmarks; no listing
+6ED4A35B09C79C4E2332A9A8071C2C338C1E5143332961D903E2EF089166DEF4	knowledge/LEDGER.md	a ledger claim: the data flow told in words, registers and offsets as landmarks; no listing
+5F545EAE42B9E408DADC0FBDF0A9C1311F2F5BCF705DA97FB73AB70BAF6B416E	knowledge/LEDGER.md	a ledger claim: the data flow told in words, registers and offsets as landmarks; no listing
+8D51255620B12E6A7E54E5A46B05753838DF84F0DA50A9ACB33CFE1CD28B74FE	knowledge/LEDGER.md	a ledger claim: the data flow told in words, registers and offsets as landmarks; no listing
+9940ADD43DC8C63359094942F93FB090F564400CEBCD6E997FFD6CDDFF000671	knowledge/LEDGER.md	a ledger claim: the data flow told in words, registers and offsets as landmarks; no listing
+2F28F9842D73CF35396E4F9C3459E306F4DEC3F7946601263EE3138D39F0A232	knowledge/LEDGER.md	a ledger claim: the data flow told in words, registers and offsets as landmarks; no listing
+A9E0C8E31C8AFD3459208A118729DA63322B16F991EDE485F88E822C81672EE1	knowledge/LEDGER.md	a ledger claim: the data flow told in words, registers and offsets as landmarks; no listing
+7F69D2D094B652F1707EA6A68EA06A4FDDE6E6F104F4FBE7BFEF678B0B0DF00E	knowledge/LEDGER.md	a ledger claim: the data flow told in words, registers and offsets as landmarks; no listing
+C31B3FEE2DAE1327AA48A26877D783F4AD39CC0BAD59639B2CACA94F24186F72	knowledge/LEDGER.md	a ledger claim: the data flow told in words, registers and offsets as landmarks; no listing
+C06BC6E3E35B37F72849FD7091F74234779C48051E16B463F3845857BC7FF657	knowledge/LEDGER.md	a ledger claim: the data flow told in words, registers and offsets as landmarks; no listing
+16D9BC55A78EB6E11B7AFF352F3CC4B807A456288D32996D49119C61B02E467C	knowledge/LEDGER.md	a ledger claim: the data flow told in words, registers and offsets as landmarks; no listing
+2982105297A17F43ADBDCB174940CD5AB0AB3623C01D522BB826246B0503ACDE	knowledge/LEDGER.md	a ledger claim: the data flow told in words, registers and offsets as landmarks; no listing
+EBFB875D0CF29F556588AABF2A67EDDFB522A294B443607D54E36EF3E03110BA	knowledge/LEDGER.md	a ledger claim: the data flow told in words, registers and offsets as landmarks; no listing
+9A9DB952FF0E487C13352C89FB5131D8975511AE98118DE4BA5DCF057A1CF12B	knowledge/LEDGER.md	a ledger claim: the data flow told in words, registers and offsets as landmarks; no listing
+6995A7716C72EBE41413FB662A456BBBA486D2F308B98DAF52F6508DF887BFD4	knowledge/LEDGER.md	a ledger claim: the data flow told in words, registers and offsets as landmarks; no listing
+8CCD0EA5B501679E14CC6ED6FAEB0DE2602CB55B4C0403CFFF5C2056A5F2BED1	native/content/model_common_textures.cpp	our comment: a calling convention, a data flow or a generic notation in words (a landmark)
+A539D715348D81D0B50361B5EC3C5755616CED6DCB8067DCE77167415E3AD602	native/frame/Build-GameBootstrap.ps1	our build script's code, a false positive
+F3861E26BA453C7B94FCD283EE85B309E1E8EE9F79A4A35ED79DB474BA800854	native/frame/Build-GameBootstrap.ps1	our build script's code, a false positive
+08058F8BB08A12A63412555FD038FE10B3876E2218B00A26D35D6C367A01F51B	native/frame/Build-GameBootstrap.ps1	our build script's code, a false positive
+70A9402E402783009AB9FEABE70A9AA1BB0ADC7B3C98ADE51F68194B7D718734	native/frame/effect_draw.cpp	our comment: a calling convention, a data flow or a generic notation in words (a landmark)
+69EB9669510D00E9D881B3D25CD1A6E0166C39AE350C3678CFE1F001EBE48CA9	native/frame/effect_system.cpp	our comment: a calling convention, a data flow or a generic notation in words (a landmark)
+67A66E4B2704D81C04F50BB152A572F65BC25ECFC83DB498534EB4DD02C64B06	native/frame/ffx_display_sites.h	our comment: a calling convention, a data flow or a generic notation in words (a landmark)
+7EB7F83414C1916F87A75E076895AF5C445784C21EAD4FC694A6E99B184291F8	native/frame/ffx_observe.cpp	our own stub's code described (its instructions are ours)
+25B6FDC52ED76B508ADE28A08BB95CE862C142A2B674DE1555301BF067A8DC46	native/frame/ffx_observe.cpp	our own stub's code described (its instructions are ours)
+142005E3A4A7BAB49F27C90233E44D803BCA8B82868E4247D95F15029687F2C1	native/frame/ffx_observe.cpp	our own stub's code described (its instructions are ours)
+E6A90B0119603A97A14B60762D070B9AEB4056977E99F61309581C17A5C21EBA	native/frame/ffx_observe.h	our comment: a calling convention, a data flow or a generic notation in words (a landmark)
+865FB75D44E6C79C80375DBBA65BB4D9039D27D5CF9A103030E822F11BC723BA	native/frame/ffx_observe_test.cpp	our comment: a calling convention, a data flow or a generic notation in words (a landmark)
+EED40F1F7A87C34B92DE79D457E84B49F103EC0CDD2C310A0E6B46E5096C10A9	native/frame/ffx_observe_test.cpp	our comment: a calling convention, a data flow or a generic notation in words (a landmark)
+EFB24376CC4777EE1C02C2D654E9D40B04CF74F57CBDA6A51D69652DF1B3F111	native/frame/game_bootstrap/02b_rekindled_graphics.inc	our comment: a calling convention, a data flow or a generic notation in words (a landmark)
+087589AC67EF1E9931AED048C997A27FE9562AD2544820BC24A7CC9D46DC5E85	native/frame/game_bootstrap/02b_rekindled_graphics.inc	our comment: a calling convention, a data flow or a generic notation in words (a landmark)
+6FC554402E8F2851C5DEAD76F037994F327809E5A31D760A9713D4027A981ACC	native/frame/game_bootstrap/04_updates_and_test_tools.inc	our comment: a calling convention, a data flow or a generic notation in words (a landmark)
+CAB545E8F01E7EC1A728E77BBB7C37FB56254342110FABDD0B95BD9F526BDC0D	native/frame/game_bootstrap/04_updates_and_test_tools.inc	our comment: a calling convention, a data flow or a generic notation in words (a landmark)
+D0583B74B3272BCF63B0A8ACE9346566AB7F65ED46CBC235C38235F68588935B	native/frame/game_bootstrap/04_updates_and_test_tools.inc	our comment: a calling convention, a data flow or a generic notation in words (a landmark)
+011E387FBEBD5A31AA81A36861A6DB9919B1D6AC12735597B4359D009D9985B0	native/frame/game_bootstrap/04_updates_and_test_tools.inc	our comment: a calling convention, a data flow or a generic notation in words (a landmark)
+3218A9495F4ABE5A81346E5909181552821AA533B87726BE7D4BB54DF94098A3	native/frame/game_bootstrap/04_updates_and_test_tools.inc	our comment: a calling convention, a data flow or a generic notation in words (a landmark)
+90C5FE16BC07FAB28A9033236FD5EC117150E671B1BD26D560E69EA7AB9A9C53	native/frame/game_bootstrap/04_updates_and_test_tools.inc	our comment: a calling convention, a data flow or a generic notation in words (a landmark)
+3B23EA2FB24AD93AE759EC3E013AA3889691908F81037B55E9A6EB1E24D52FE0	native/frame/game_bootstrap/04_updates_and_test_tools.inc	our comment: a calling convention, a data flow or a generic notation in words (a landmark)
+C00E01B12260644E97986759B5A3742A1159A6791FBCD0B8016646BFCE9A8CDF	native/frame/game_bootstrap/04_updates_and_test_tools.inc	our comment: a calling convention, a data flow or a generic notation in words (a landmark)
+5FAA5F7CBB7DA5343B8A2D84BDEC9954EDDE5642343DF02143E6109EE3B00544	native/frame/game_bootstrap/04_updates_and_test_tools.inc	our comment: a calling convention, a data flow or a generic notation in words (a landmark)
+536E2884E0C095067C711EBC48FAFF601FF8712CF3516E3C93924AE17BE767DD	native/frame/game_bootstrap/04_updates_and_test_tools.inc	our own stub's code described (its instructions are ours)
+68A823F4330E382BFFE1C56325EB587690A84C3DD9AF6015FFF2E894D39AC17E	native/frame/game_bootstrap/04_updates_and_test_tools.inc	our comment: a calling convention, a data flow or a generic notation in words (a landmark)
+2CB1BFD34B476E59D3811CFECD136EA87508506EF2F7F74A2EB7F44E3510412A	native/frame/game_bootstrap/04_updates_and_test_tools.inc	our comment: a calling convention, a data flow or a generic notation in words (a landmark)
+4EC3B4D34D441EFC96951298ADB4153946196ADE95C19B66DDD506476DC1F51B	native/frame/game_bootstrap/04_updates_and_test_tools.inc	our comment: a calling convention, a data flow or a generic notation in words (a landmark)
+DD001AE253B0A89731AFA1C5035157088A4FA2817AE066B798C89C183EB24DC5	native/frame/game_bootstrap/04_updates_and_test_tools.inc	our comment: a calling convention, a data flow or a generic notation in words (a landmark)
+BD0AF1E655C5DE694320232FB76396FED0A485F5CA24752950B48D0D6795C46B	native/frame/game_bootstrap/04_updates_and_test_tools.inc	our comment: a calling convention, a data flow or a generic notation in words (a landmark)
+F3BE9728E70F48C366DC051B837885FAEC32749A640450D1F5E5B1A74160FB49	native/frame/game_bootstrap/04c_scene_witnesses.inc	our comment: a calling convention, a data flow or a generic notation in words (a landmark)
+CFC632CB4509FC6155128DD57E68C1A8C4055739F132DC9ABA261B90BF30715C	native/frame/game_bootstrap/07_scene_lighting.inc	our comment: a calling convention, a data flow or a generic notation in words (a landmark)
+D9DBE356A2179A1947E4E18753DAFE7FCA329262DD7821CDA39B1DA56BD2CC83	native/frame/game_bootstrap/12_scene_collect.inc	our comment: a calling convention, a data flow or a generic notation in words (a landmark)
+4CF7FE4C8629A40CC7CBEF5B70BB149A2C437A8D9B1B3E0E3D9F9EB035492D19	native/frame/game_bootstrap/12_scene_collect.inc	our comment: a calling convention, a data flow or a generic notation in words (a landmark)
+3553A3C6F90C6F44BF48A74081283655C51BEC3F1FC225354543BBD8D1EEFD97	native/frame/game_bootstrap/15_cpu_service_and_input.inc	our comment: a calling convention, a data flow or a generic notation in words (a landmark)
+F7DF0420B46C8A96224266509C0E116D4DE24DBD927B048368609D90B34814F9	native/frame/game_bootstrap/15_cpu_service_and_input.inc	our comment: a calling convention, a data flow or a generic notation in words (a landmark)
+0BED68F298D53B2103813FF27567F04EF1AEB2A93D7B403FB117F1F1DEC05DBE	native/frame/game_bootstrap/15_cpu_service_and_input.inc	our comment: a calling convention, a data flow or a generic notation in words (a landmark)
+E1416D446B39D333425B845DB38E784A1D219ABFD2B7349B04BEAA4230E6A159	native/frame/game_bootstrap/15_cpu_service_and_input.inc	our comment: a calling convention, a data flow or a generic notation in words (a landmark)
+FA518A408C7D57335E4FABE630F7EC38DDD542A2A4CB684CD6FEFB1C200677F4	native/frame/game_bootstrap/15_cpu_service_and_input.inc	our comment: a calling convention, a data flow or a generic notation in words (a landmark)
+3C37B76CF8C188789D20017D7DA4BAF5C888C7B93DB7305A9494AF54684BAE71	native/frame/game_bootstrap/15_cpu_service_and_input.inc	our comment: a calling convention, a data flow or a generic notation in words (a landmark)
+271FB0A0489697CDED64E0D8E09FD1627F02758F55AA416AA575FB78AB230D5A	native/frame/game_bootstrap/15_cpu_service_and_input.inc	our comment: a calling convention, a data flow or a generic notation in words (a landmark)
+500CCFDF8B668FEA271F99EACA51EA4EDBFE00E2CB16E7536AA6681A79756151	native/frame/game_bootstrap/15_cpu_service_and_input.inc	our own stub's code described (its instructions are ours)
+224D6B8EEBAB3991CA5A995F29706DD970F373171EADC460330BF4B1C884C250	native/frame/game_bootstrap/16_offscreen_and_movies.inc	our comment: a calling convention, a data flow or a generic notation in words (a landmark)
+D4077F87AFE8CDFCCC55E391E696AB629A695E20E2BAE437B51A280029B2EE41	native/frame/game_bootstrap/16_offscreen_and_movies.inc	our comment: a calling convention, a data flow or a generic notation in words (a landmark)
+21E70207A921F0B8A3D4265F964CBD70208C04378C42957358400F214ADB69D2	native/frame/game_bootstrap/16_offscreen_and_movies.inc	our comment: a calling convention, a data flow or a generic notation in words (a landmark)
+8CC45CF97E892719076DBB42A350BF8F17527AA7CD6E70F8854619089839BF20	native/frame/game_bootstrap/16b_rekindled_overlay.inc	our comment: a calling convention, a data flow or a generic notation in words (a landmark)
+1F76B86DF29020AA55E9B5D12523953E60BC731ACF0321378580C34A1B877DAF	native/frame/game_bootstrap/21_effects.inc	our comment: a calling convention, a data flow or a generic notation in words (a landmark)
+CF0CFB3494FFEE3B31A25819ACEB631F9E9A54987AF588543993548391934F57	native/frame/game_bootstrap/21_effects.inc	our comment: a calling convention, a data flow or a generic notation in words (a landmark)
+FAA044664923FA8F1C443AC8C505659FCAB82E8310A3E79632007A82C605BEC8	native/frame/game_bootstrap/21_effects.inc	our comment: a calling convention, a data flow or a generic notation in words (a landmark)
+55E603295DFCB2CEAF78699F364E32F67E84471C724E1ECF418A8D89404A6D4F	native/frame/game_bootstrap/21_effects.inc	our comment: a calling convention, a data flow or a generic notation in words (a landmark)
+23D1A9153B23E1A357085EF17484A44B98DA72DD080FEB588C39126E75C1A5E7	native/frame/game_bootstrap/21_effects.inc	our comment: a calling convention, a data flow or a generic notation in words (a landmark)
+31FF1745D6FF17C6E2205745AC4D9AD52BFE81389455626566480020F164050E	native/frame/game_bootstrap/22_setup.inc	our comment: a calling convention, a data flow or a generic notation in words (a landmark)
+B7F11B96096D8E290CA96A1F915A13B2C39F8AFFAEFDB8BC0B7A69EECF979780	native/frame/yebis_glare_test.cpp	our shader comment: the game's resources and constants named as landmarks; no instruction
+D9F71D21987BD8A9BB69091698117BFECEDA3ADA09CCB9FC3E8D282968594BBA	native/frame/yebis_glare_test.cpp	our shader comment: the game's resources and constants named as landmarks; no instruction
+ACD702BD8102D1EAC28445BDE1C608D5D61FF83E555E5B04A6B42E1439A6B045	native/renderer/rt_scene.h	our shader comment: the game's resources and constants named as landmarks; no instruction
+052517B32109F3ECB4B162C683209B36D6789DE4148E0DD6617D31EA6BD88768	native/renderer/scene_pass_frame.cpp	a false positive: two of the plan's step names
+AD81A79FF3470FA3EC065B93BD5955E20E113D20ED512CCA19B9B1A186836B41	native/renderer/shaders/post_tone.hlsl	our shader comment: the game's resources and constants named as landmarks; no instruction
+91FA4EE30D845345ECC52AD680D4C7A0F9BDDB3DF2C51EB7D580C44F3873B426	native/renderer/shaders/rt_material.hlsli	our shader comment: the game's resources and constants named as landmarks; no instruction
+4D2D819DED02B3A04DE0263F4A2A5E0606E0F946ECE7E5B22512886F7469A263	native/renderer/shaders/rt_reflect.hlsl	our shader comment: the game's resources and constants named as landmarks; no instruction
+CF5717004C3D5393484D0655993D186412EE337C0FCA5E19CE953AB06D9A2B9D	native/renderer/shaders/rt_reflect.hlsl	our shader comment: the game's resources and constants named as landmarks; no instruction
+C11753BA964A0973F21C2301398B1142555427E543454A5074CEA6FDDEB53A2B	native/renderer/shaders/rt_reflect.hlsl	our shader comment: the game's resources and constants named as landmarks; no instruction
+0802D7232BC412F7D67EFBAA45008F749BD829DCA7F2F8DD89930ABE2668BD75	native/renderer/shaders/rt_skin.hlsl	our shader comment: the game's resources and constants named as landmarks; no instruction
+5D85A71F12D0B3373CD5FFB4DC597AE63915F91469A4CAD45CC45DC23E3F2E70	scripts/Compare-NativeBinary.ps1	our script's code, a false positive
+7DDC33669FDFA7B9CC1995D2D77684FC33DAE7289F07727EA551CFB04462CBB2	scripts/Compare-NativeBinary.ps1	our script's code, a false positive
+73F0254F776E671A6039CDA38CAA866BD62DE41A91203E222BF05A3A1CF2023E	tools/Launch-DS3-DX12.ps1	our script's code, a false positive
+5B0308B080963CC7D1E0EE31B4C1576C603102F00EA0A4DB7B801F0654724E07	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+AD33D92399CC879E09ED7235D9AF3D48816D7F9EFE36254A3130E3BC6EB1DA58	kit/tools/Export-LightCopy.ps1	the export's own rules: a self-test or a rule's comment, its forms and addresses invented
+7BF528162D90A851BEFA8DF4F4659103FB151395CA73F3BDE6794DC24FAE15D7	kit/tools/KitCheck.ps1	our script's code (a regular expression reading the kit's reference), a false positive

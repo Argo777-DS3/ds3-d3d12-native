@@ -1,0 +1,7 @@
+# investigations/README.md rows moved out (2026-12-19, D-0291: the index over its 28 KB target)
+
+The row as it stood before, its links rewritten relative to this file:
+
+| [I-0141](../../../investigations/I-0141-cutscene-lighting/RESULT.md) | ROADMAP workstream 7 step 7: the cutscenes' and the player's traced lighting (L'éclairage des cinématiques et du joueur en RT/PT) | Closed (2026-11-25, step 7 closed; t26.a back at workstream 12): tranches 1 to 35 (the ceremony smoke and haze, m32's models and keys, the fades, the sun at the traced hits, cut 2's specular ambient INFERRED); a cutscene's lights 1 to 3 kept (D-0279, D-0282); D-0293, D-0294, D-0297. |
+| [I-0130](../../../investigations/I-0130-animation-study/RESULT.md) | Study for ROADMAP's « Gameplay after Elden Ring »: DS3's animations and what Claude could write (Étude : les animations de DS3 (Havok, TAE, behaviors) et ce que Claude pourrait en écrire) | Complete (2026-11-08, study): DS3's Havok animations, TAE and behaviors read without the SDK, clips written back within 0.06° ([STUDY](../../../investigations/I-0130-animation-study/STUDY.md)). |
+| [I-0138](../../../investigations/I-0138-modern-post-chain/RESULT.md) | ROADMAP workstream 11: the modern post-processing chain in YEBIS's place (La chaîne de post-traitement moderne à la place de YEBIS) | Complete (2026-11-25, closed by Thomas: the bloom kept at YEBIS's setting; the m32 rays to workstream 12): tranches 1 to 10 merged (YEBIS out of the module), their list in its RESULT and the [archive](../2026-12-04/investigations-README-rows.md). |
